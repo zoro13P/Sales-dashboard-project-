@@ -1,0 +1,38 @@
+-- Power BI DAX measures
+-- Import Sales_Data.csv and rename the table to Sales_Data.
+
+Total Sales = SUM(Sales_Data[SalesINR])
+
+Total Profit = SUM(Sales_Data[ProfitINR])
+
+Total Orders = DISTINCTCOUNT(Sales_Data[OrderID])
+
+Units Sold = SUM(Sales_Data[Quantity])
+
+Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
+
+Average Order Value = DIVIDE([Total Sales], [Total Orders], 0)
+
+Average Discount % = AVERAGE(Sales_Data[DiscountPct])
+
+Sales Previous Year =
+CALCULATE(
+    [Total Sales],
+    SAMEPERIODLASTYEAR('Date'[Date])
+)
+
+Sales YoY % =
+DIVIDE([Total Sales] - [Sales Previous Year], [Sales Previous Year], 0)
+
+-- Create a Date table using:
+Date =
+CALENDAR(MIN(Sales_Data[OrderDate]), MAX(Sales_Data[OrderDate]))
+
+-- Then add calculated columns to Date:
+Year = YEAR('Date'[Date])
+Month = FORMAT('Date'[Date], "MMM")
+Month Number = MONTH('Date'[Date])
+Year-Month = FORMAT('Date'[Date], "YYYY-MM")
+
+-- Mark Date as the Date table and create a relationship:
+-- Date[Date] (one) -> Sales_Data[OrderDate] (many)

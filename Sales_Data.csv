@@ -1,0 +1,1201 @@
+OrderID,OrderDate,Region,Category,Product,Quantity,UnitPriceINR,DiscountPct,SalesINR,CostINR,ProfitINR,CustomerType,PaymentMode
+ORD-00381,2024-01-04,West,Office Supplies,Desk Organizer,5,382.65,0.0,1913.25,1564.67,348.58,Returning,Cash
+ORD-00773,2024-01-04,North,Technology,Keyboard,6,1432.84,0.0,8597.04,6226.57,2370.47,Returning,UPI
+ORD-00901,2024-01-04,Central,Technology,Mouse,2,815.13,0.05,1548.75,1136.86,411.89,Returning,UPI
+ORD-00845,2024-01-04,North,Technology,Keyboard,6,1559.08,0.1,8419.03,6871.33,1547.7,Returning,Card
+ORD-00846,2024-01-04,South,Technology,Mouse,7,758.6,0.05,5044.69,3779.02,1265.67,Returning,UPI
+ORD-00465,2024-01-05,Central,Furniture,Desk,3,15269.23,0.0,45807.69,32506.7,13300.99,Returning,Card
+ORD-00104,2024-01-06,Central,Office Supplies,Notebook,4,70.13,0.1,252.47,221.37,31.1,Returning,Card
+ORD-01190,2024-01-06,North,Technology,Printer,8,10947.69,0.1,78823.37,51465.36,27358.01,Returning,UPI
+ORD-00575,2024-01-06,West,Furniture,Desk,8,12462.21,0.1,89727.91,63010.03,26717.88,Returning,UPI
+ORD-00707,2024-01-06,South,Office Supplies,Pen Set,1,169.12,0.05,160.66,100.57,60.09,New,UPI
+ORD-01175,2024-01-07,West,Furniture,Filing Cabinet,4,5529.15,0.1,19904.94,16256.58,3648.36,New,UPI
+ORD-00303,2024-01-08,West,Technology,Printer,4,9820.99,0.15,33391.37,23126.21,10265.16,Returning,UPI
+ORD-01070,2024-01-08,West,Technology,Mouse,7,811.24,0.1,5110.81,3560.94,1549.87,Returning,UPI
+ORD-00790,2024-01-09,South,Technology,Keyboard,3,1754.64,0.05,5000.72,3109.24,1891.48,New,UPI
+ORD-00801,2024-01-09,North,Technology,Printer,1,8926.77,0.0,8926.77,6746.12,2180.65,Returning,UPI
+ORD-01038,2024-01-11,East,Furniture,Bookshelf,4,7097.36,0.05,26969.97,17203.93,9766.04,New,UPI
+ORD-00839,2024-01-11,South,Office Supplies,Desk Organizer,4,421.75,0.1,1518.3,1232.8,285.5,New,UPI
+ORD-01121,2024-01-11,West,Office Supplies,Notebook,2,80.91,0.0,161.82,94.2,67.62,New,Card
+ORD-00410,2024-01-11,East,Furniture,Desk,1,13562.89,0.1,12206.6,8830.81,3375.79,New,Net Banking
+ORD-00889,2024-01-12,North,Office Supplies,Paper,7,360.64,0.0,2524.48,1804.96,719.52,New,Card
+ORD-00415,2024-01-14,West,Technology,Mouse,3,749.79,0.05,2136.9,1700.99,435.91,Returning,Cash
+ORD-00478,2024-01-14,Central,Office Supplies,Paper,6,381.32,0.0,2287.92,1711.05,576.87,Returning,Cash
+ORD-00233,2024-01-15,North,Technology,Mouse,1,763.14,0.0,763.14,575.18,187.96,Returning,Net Banking
+ORD-00540,2024-01-16,South,Technology,Monitor,3,14139.42,0.15,36055.52,26792.14,9263.38,New,Card
+ORD-00300,2024-01-16,South,Technology,Mouse,7,730.79,0.0,5115.53,3045.84,2069.69,Returning,UPI
+ORD-00369,2024-01-17,West,Technology,Laptop,3,57370.43,0.05,163505.73,112823.77,50681.96,Returning,Card
+ORD-00170,2024-01-17,Central,Furniture,Filing Cabinet,6,5890.35,0.05,33575.0,28858.56,4716.44,Returning,Cash
+ORD-00272,2024-01-17,East,Office Supplies,Notebook,6,79.31,0.05,452.07,299.9,152.17,Returning,UPI
+ORD-01167,2024-01-17,North,Furniture,Office Chair,4,9562.95,0.1,34426.62,22394.82,12031.8,Returning,UPI
+ORD-00821,2024-01-18,Central,Technology,Keyboard,3,1659.81,0.15,4232.52,3411.91,820.61,Returning,Cash
+ORD-00429,2024-01-19,South,Furniture,Filing Cabinet,2,6424.09,0.0,12848.18,8780.61,4067.57,Returning,UPI
+ORD-01180,2024-01-19,West,Technology,Keyboard,4,1414.89,0.05,5376.58,3997.82,1378.76,New,UPI
+ORD-00454,2024-01-19,North,Technology,Laptop,2,59747.21,0.0,119494.42,93737.19,25757.23,New,Card
+ORD-00830,2024-01-22,Central,Technology,Laptop,1,58697.06,0.15,49892.5,40945.49,8947.01,New,Card
+ORD-00138,2024-01-23,East,Technology,Mouse,5,705.75,0.15,2999.44,2590.6,408.84,Returning,Cash
+ORD-00787,2024-01-24,West,Technology,Mouse,4,704.04,0.0,2816.16,2029.7,786.46,New,Card
+ORD-00385,2024-01-24,North,Furniture,Desk,6,15773.05,0.05,89906.38,70789.02,19117.36,Returning,Net Banking
+ORD-00663,2024-01-26,North,Technology,Mouse,6,631.07,0.0,3786.42,2995.12,791.3,New,Card
+ORD-00147,2024-01-26,Central,Furniture,Filing Cabinet,2,6897.05,0.2,11035.28,10390.28,645.0,Returning,UPI
+ORD-00844,2024-01-27,South,Furniture,Filing Cabinet,5,5615.85,0.0,28079.25,22432.87,5646.38,New,Cash
+ORD-00970,2024-01-27,West,Furniture,Desk,6,12054.44,0.0,72326.64,46485.38,25841.26,New,Card
+ORD-00117,2024-01-28,North,Office Supplies,Stapler,2,194.79,0.05,370.1,274.53,95.57,Returning,Cash
+ORD-00328,2024-01-28,West,Office Supplies,Desk Organizer,5,456.09,0.1,2052.4,1405.67,646.73,New,UPI
+ORD-00870,2024-01-30,West,Technology,Printer,3,9326.35,0.0,27979.05,22644.19,5334.86,Returning,UPI
+ORD-00902,2024-01-31,West,Technology,Monitor,3,12097.09,0.1,32662.14,28862.68,3799.46,Returning,UPI
+ORD-01099,2024-01-31,North,Technology,Keyboard,6,1636.94,0.0,9821.64,7333.47,2488.17,New,UPI
+ORD-01019,2024-01-31,Central,Technology,Printer,8,9705.35,0.1,69878.52,51981.09,17897.43,Returning,Cash
+ORD-00250,2024-01-31,South,Furniture,Bookshelf,3,6980.84,0.15,17801.14,15782.22,2018.92,Returning,UPI
+ORD-00817,2024-02-01,North,Furniture,Office Chair,4,8398.59,0.0,33594.36,22902.96,10691.4,New,UPI
+ORD-00056,2024-02-01,South,Office Supplies,Stapler,5,199.87,0.1,899.42,782.53,116.89,New,Card
+ORD-00562,2024-02-01,East,Furniture,Bookshelf,4,7145.44,0.1,25723.58,20060.11,5663.47,Returning,Card
+ORD-01110,2024-02-02,West,Office Supplies,Pen Set,8,147.81,0.1,1064.23,687.82,376.41,New,Card
+ORD-00397,2024-02-02,East,Office Supplies,Desk Organizer,2,428.1,0.05,813.39,562.83,250.56,Returning,UPI
+ORD-00811,2024-02-02,East,Technology,Monitor,4,13731.14,0.0,54924.56,37884.83,17039.73,Returning,Card
+ORD-00352,2024-02-02,North,Technology,Keyboard,5,1340.61,0.2,5362.44,4346.04,1016.4,New,UPI
+ORD-00574,2024-02-05,West,Office Supplies,Paper,6,355.11,0.0,2130.66,1327.77,802.89,Returning,Net Banking
+ORD-00699,2024-02-06,South,Technology,Printer,7,9682.04,0.05,64385.57,42536.86,21848.71,New,UPI
+ORD-00584,2024-02-07,East,Office Supplies,Stapler,8,216.91,0.05,1648.52,1093.2,555.32,Returning,Cash
+ORD-00848,2024-02-07,West,Office Supplies,Paper,4,352.62,0.0,1410.48,1004.27,406.21,New,Cash
+ORD-00546,2024-02-08,West,Office Supplies,Pen Set,7,150.85,0.0,1055.95,796.7,259.25,Returning,UPI
+ORD-00887,2024-02-08,West,Office Supplies,Notebook,8,73.2,0.1,527.04,424.11,102.93,Returning,Net Banking
+ORD-00898,2024-02-09,East,Technology,Monitor,6,11037.71,0.15,56292.32,44151.83,12140.49,Returning,UPI
+ORD-01026,2024-02-10,South,Furniture,Office Chair,6,9308.73,0.2,44681.9,38548.74,6133.16,New,Card
+ORD-00542,2024-02-10,North,Furniture,Filing Cabinet,4,6673.82,0.15,22690.99,18396.91,4294.08,New,Card
+ORD-01021,2024-02-10,West,Furniture,Office Chair,2,9274.13,0.15,15766.02,13819.86,1946.16,Returning,UPI
+ORD-00858,2024-02-11,Central,Furniture,Bookshelf,8,5952.21,0.0,47617.68,30017.27,17600.41,New,UPI
+ORD-00150,2024-02-12,Central,Office Supplies,Stapler,8,188.78,0.0,1510.24,1133.98,376.26,Returning,Card
+ORD-01136,2024-02-12,East,Furniture,Filing Cabinet,1,7000.16,0.0,7000.16,5013.79,1986.37,Returning,Net Banking
+ORD-00619,2024-02-14,South,Furniture,Bookshelf,2,6198.76,0.05,11777.64,8871.15,2906.49,New,UPI
+ORD-00036,2024-02-16,North,Furniture,Bookshelf,4,8038.18,0.15,27329.81,24807.22,2522.59,New,UPI
+ORD-00279,2024-02-17,North,Office Supplies,Pen Set,2,160.73,0.0,321.46,225.88,95.58,Returning,Net Banking
+ORD-00518,2024-02-18,Central,Office Supplies,Stapler,4,220.34,0.1,793.22,678.38,114.84,New,Net Banking
+ORD-01035,2024-02-18,Central,Office Supplies,Notebook,6,71.05,0.15,362.35,263.69,98.66,Returning,Card
+ORD-00045,2024-02-19,North,Technology,Printer,3,9344.22,0.1,25229.39,21455.21,3774.18,Returning,UPI
+ORD-00387,2024-02-19,Central,Office Supplies,Pen Set,6,165.04,0.0,990.24,777.35,212.89,Returning,UPI
+ORD-00899,2024-02-21,North,Office Supplies,Notebook,6,80.89,0.0,485.34,386.55,98.79,New,Net Banking
+ORD-01022,2024-02-22,East,Office Supplies,Pen Set,1,145.65,0.0,145.65,113.4,32.25,Returning,Card
+ORD-00659,2024-02-22,North,Office Supplies,Paper,3,367.57,0.0,1102.71,639.85,462.86,Returning,Card
+ORD-00069,2024-02-25,West,Technology,Laptop,4,57996.98,0.15,197189.73,189162.27,8027.46,New,Net Banking
+ORD-01055,2024-02-25,South,Technology,Monitor,5,11151.42,0.2,44605.68,43849.66,756.02,Returning,Card
+ORD-01027,2024-02-26,Central,Furniture,Filing Cabinet,6,5838.21,0.0,35029.26,23213.16,11816.1,Returning,UPI
+ORD-00217,2024-02-27,Central,Furniture,Bookshelf,4,6911.33,0.0,27645.32,21994.9,5650.42,Returning,UPI
+ORD-00127,2024-02-27,South,Furniture,Bookshelf,2,7686.61,0.0,15373.22,9923.0,5450.22,Returning,UPI
+ORD-01096,2024-02-28,Central,Office Supplies,Desk Organizer,5,429.02,0.15,1823.33,1652.14,171.19,Returning,Cash
+ORD-00439,2024-02-29,East,Technology,Keyboard,8,1695.45,0.15,11529.06,8696.24,2832.82,Returning,Card
+ORD-00280,2024-03-01,Central,Office Supplies,Desk Organizer,4,407.13,0.1,1465.67,957.11,508.56,Returning,Net Banking
+ORD-01122,2024-03-02,North,Office Supplies,Stapler,6,219.58,0.1,1185.73,1045.47,140.26,New,Cash
+ORD-00678,2024-03-02,South,Office Supplies,Desk Organizer,4,511.34,0.0,2045.36,1271.38,773.98,Returning,Card
+ORD-00246,2024-03-02,West,Furniture,Filing Cabinet,6,7311.23,0.0,43867.38,27574.04,16293.34,Returning,Card
+ORD-00431,2024-03-02,West,Furniture,Desk,3,13414.63,0.15,34207.31,29371.88,4835.43,Returning,UPI
+ORD-00007,2024-03-03,West,Office Supplies,Paper,1,356.94,0.1,321.25,209.56,111.69,Returning,Card
+ORD-00881,2024-03-03,Central,Furniture,Desk,3,11926.05,0.2,28622.52,25959.24,2663.28,Returning,UPI
+ORD-00753,2024-03-03,East,Office Supplies,Notebook,2,68.98,0.1,124.16,85.55,38.61,Returning,Cash
+ORD-00196,2024-03-04,East,Technology,Printer,5,10990.88,0.05,52206.68,44681.91,7524.77,New,Card
+ORD-00728,2024-03-05,North,Technology,Keyboard,3,1293.92,0.0,3881.76,2782.9,1098.86,Returning,Cash
+ORD-00001,2024-03-06,West,Furniture,Filing Cabinet,7,7118.21,0.1,44844.72,40418.58,4426.14,Returning,UPI
+ORD-00172,2024-03-06,South,Office Supplies,Paper,7,335.69,0.0,2349.83,1469.33,880.5,Returning,Card
+ORD-00695,2024-03-06,Central,Office Supplies,Desk Organizer,6,505.81,0.0,3034.86,2310.1,724.76,New,Card
+ORD-00133,2024-03-07,North,Technology,Mouse,1,814.29,0.0,814.29,635.3,178.99,New,UPI
+ORD-00826,2024-03-07,Central,Office Supplies,Paper,2,340.79,0.0,681.58,512.17,169.41,Returning,Card
+ORD-00359,2024-03-07,East,Office Supplies,Notebook,6,79.12,0.0,474.72,324.71,150.01,Returning,Card
+ORD-00910,2024-03-07,North,Furniture,Filing Cabinet,2,5486.1,0.0,10972.2,7108.45,3863.75,Returning,Net Banking
+ORD-00033,2024-03-08,West,Technology,Laptop,7,56192.18,0.0,393345.26,237020.91,156324.35,Returning,Card
+ORD-00951,2024-03-09,West,Furniture,Filing Cabinet,1,5814.13,0.1,5232.72,3584.34,1648.38,Returning,UPI
+ORD-00376,2024-03-09,South,Technology,Mouse,4,648.61,0.1,2335.0,1994.68,340.32,New,Net Banking
+ORD-00581,2024-03-09,Central,Technology,Monitor,6,11142.12,0.2,53482.18,42429.34,11052.84,Returning,UPI
+ORD-00010,2024-03-09,East,Technology,Mouse,7,626.61,0.05,4166.96,3594.19,572.77,Returning,Card
+ORD-00243,2024-03-10,West,Technology,Monitor,2,12289.44,0.0,24578.88,19750.38,4828.5,New,Net Banking
+ORD-00700,2024-03-10,East,Furniture,Desk,2,16008.09,0.2,25612.94,20255.79,5357.15,New,Net Banking
+ORD-00674,2024-03-10,North,Furniture,Office Chair,3,9702.88,0.05,27653.21,21010.2,6643.01,New,UPI
+ORD-00977,2024-03-10,North,Office Supplies,Stapler,4,246.07,0.05,935.07,770.62,164.45,New,Card
+ORD-00791,2024-03-10,South,Office Supplies,Notebook,3,68.7,0.05,195.8,123.67,72.13,Returning,Net Banking
+ORD-00218,2024-03-11,West,Technology,Monitor,1,11542.5,0.1,10388.25,6955.11,3433.14,Returning,Net Banking
+ORD-00087,2024-03-11,West,Technology,Printer,5,8718.9,0.15,37055.32,35011.61,2043.71,New,UPI
+ORD-00588,2024-03-13,North,Technology,Monitor,8,11940.77,0.1,85973.54,70325.13,15648.41,Returning,UPI
+ORD-00891,2024-03-13,North,Office Supplies,Notebook,4,85.34,0.1,307.22,258.6,48.62,New,UPI
+ORD-00580,2024-03-15,East,Office Supplies,Desk Organizer,8,501.4,0.05,3810.64,3080.37,730.27,Returning,Card
+ORD-00258,2024-03-16,West,Office Supplies,Notebook,3,84.37,0.1,227.8,188.75,39.05,New,Cash
+ORD-01166,2024-03-17,South,Furniture,Filing Cabinet,6,5380.13,0.0,32280.78,25200.64,7080.14,New,Card
+ORD-00516,2024-03-17,North,Office Supplies,Paper,6,314.98,0.0,1889.88,1394.82,495.06,Returning,UPI
+ORD-00460,2024-03-18,East,Office Supplies,Paper,7,327.51,0.0,2292.57,1475.54,817.03,New,Net Banking
+ORD-00818,2024-03-18,East,Office Supplies,Pen Set,1,167.41,0.05,159.04,131.41,27.63,Returning,UPI
+ORD-00171,2024-03-18,North,Office Supplies,Desk Organizer,3,430.15,0.05,1225.93,922.14,303.79,Returning,UPI
+ORD-00583,2024-03-18,East,Technology,Laptop,3,52526.25,0.0,157578.75,114890.03,42688.72,New,UPI
+ORD-00322,2024-03-19,West,Technology,Mouse,7,662.67,0.15,3942.89,3538.85,404.04,Returning,UPI
+ORD-00310,2024-03-20,West,Technology,Laptop,3,64888.93,0.0,194666.79,120430.8,74235.99,Returning,UPI
+ORD-00480,2024-03-20,South,Office Supplies,Notebook,8,81.71,0.0,653.68,517.91,135.77,New,UPI
+ORD-00808,2024-03-21,East,Furniture,Bookshelf,3,6820.68,0.05,19438.94,16576.5,2862.44,Returning,Card
+ORD-00873,2024-03-24,East,Furniture,Desk,6,15436.46,0.0,92618.76,72657.47,19961.29,New,Net Banking
+ORD-00120,2024-03-24,East,Office Supplies,Notebook,8,84.84,0.15,576.91,496.45,80.46,New,Card
+ORD-00501,2024-03-24,South,Technology,Printer,1,10131.41,0.0,10131.41,8046.32,2085.09,Returning,UPI
+ORD-01020,2024-03-25,Central,Furniture,Office Chair,1,7695.47,0.0,7695.47,4598.4,3097.07,Returning,UPI
+ORD-00365,2024-03-25,North,Office Supplies,Paper,3,300.53,0.0,901.59,602.27,299.32,Returning,Cash
+ORD-00538,2024-03-25,South,Technology,Mouse,2,658.05,0.05,1250.29,866.3,383.99,New,Card
+ORD-00726,2024-03-26,East,Technology,Printer,7,9496.16,0.0,66473.12,50986.26,15486.86,Returning,Card
+ORD-00313,2024-03-27,West,Office Supplies,Desk Organizer,2,503.51,0.0,1007.02,652.61,354.41,New,Net Banking
+ORD-00497,2024-03-27,Central,Office Supplies,Desk Organizer,5,474.35,0.0,2371.75,1490.34,881.41,New,Net Banking
+ORD-00198,2024-03-27,North,Technology,Keyboard,2,1468.96,0.0,2937.92,2183.49,754.43,New,Card
+ORD-00778,2024-03-27,North,Furniture,Office Chair,8,8378.28,0.05,63674.93,40630.07,23044.86,Returning,Card
+ORD-00946,2024-03-28,South,Furniture,Filing Cabinet,4,5334.89,0.05,20272.58,14468.33,5804.25,New,UPI
+ORD-00724,2024-03-28,Central,Office Supplies,Desk Organizer,2,511.86,0.0,1023.72,622.45,401.27,Returning,UPI
+ORD-01157,2024-03-28,North,Technology,Mouse,7,807.87,0.1,5089.58,4095.47,994.11,Returning,UPI
+ORD-01050,2024-03-28,South,Furniture,Bookshelf,7,6985.15,0.1,44006.44,33247.52,10758.92,New,UPI
+ORD-00863,2024-03-28,North,Office Supplies,Desk Organizer,6,523.19,0.05,2982.18,2353.95,628.23,New,UPI
+ORD-00418,2024-03-29,West,Office Supplies,Stapler,1,254.97,0.15,216.72,182.98,33.74,Returning,UPI
+ORD-00784,2024-03-30,North,Furniture,Desk,5,12109.89,0.1,54494.5,41274.79,13219.71,New,UPI
+ORD-00386,2024-03-30,East,Technology,Mouse,5,730.89,0.0,3654.45,2870.32,784.13,Returning,UPI
+ORD-00783,2024-03-30,West,Office Supplies,Pen Set,2,163.93,0.2,262.29,258.32,3.97,Returning,Cash
+ORD-00436,2024-03-31,Central,Furniture,Desk,2,13397.45,0.05,25455.15,17196.24,8258.91,Returning,Card
+ORD-00874,2024-04-01,West,Office Supplies,Stapler,3,227.55,0.1,614.39,559.65,54.74,Returning,Net Banking
+ORD-00157,2024-04-02,East,Furniture,Office Chair,7,8994.71,0.15,53518.52,46166.48,7352.04,Returning,Card
+ORD-01005,2024-04-03,North,Office Supplies,Desk Organizer,8,501.34,0.15,3409.11,2574.95,834.16,Returning,UPI
+ORD-00759,2024-04-03,East,Furniture,Filing Cabinet,5,7251.66,0.0,36258.3,28781.37,7476.93,Returning,Cash
+ORD-00018,2024-04-03,East,Furniture,Office Chair,3,8101.76,0.0,24305.28,14748.06,9557.22,Returning,UPI
+ORD-00221,2024-04-03,South,Furniture,Filing Cabinet,7,6045.16,0.05,40200.31,34355.98,5844.33,Returning,Net Banking
+ORD-00945,2024-04-04,West,Office Supplies,Stapler,6,219.79,0.15,1120.93,772.4,348.53,Returning,Card
+ORD-00705,2024-04-04,South,Technology,Monitor,2,13309.42,0.2,21295.07,18585.27,2709.8,New,UPI
+ORD-00074,2024-04-04,Central,Furniture,Desk,2,12564.86,0.15,21360.26,15154.8,6205.46,New,Card
+ORD-00434,2024-04-05,South,Technology,Keyboard,1,1484.89,0.0,1484.89,991.93,492.96,Returning,Card
+ORD-00414,2024-04-06,East,Technology,Keyboard,1,1712.26,0.0,1712.26,1229.01,483.25,Returning,UPI
+ORD-00670,2024-04-06,North,Furniture,Office Chair,8,8467.36,0.0,67738.88,49720.0,18018.88,Returning,UPI
+ORD-00443,2024-04-06,East,Technology,Keyboard,5,1544.7,0.1,6951.15,5277.63,1673.52,Returning,UPI
+ORD-00948,2024-04-07,East,Office Supplies,Notebook,1,81.45,0.0,81.45,56.29,25.16,New,Card
+ORD-00604,2024-04-08,East,Furniture,Bookshelf,7,6046.7,0.05,40210.56,26721.66,13488.9,Returning,Cash
+ORD-00823,2024-04-09,North,Office Supplies,Notebook,7,80.56,0.1,507.53,380.11,127.42,Returning,Card
+ORD-00682,2024-04-10,West,Technology,Keyboard,5,1657.27,0.05,7872.03,6761.01,1111.02,Returning,UPI
+ORD-00721,2024-04-11,North,Furniture,Office Chair,1,8821.53,0.0,8821.53,5245.55,3575.98,Returning,Net Banking
+ORD-00241,2024-04-12,South,Furniture,Office Chair,7,9337.37,0.15,55557.35,50549.7,5007.65,Returning,UPI
+ORD-00100,2024-04-12,Central,Furniture,Office Chair,6,8928.23,0.05,50890.91,35827.0,15063.91,Returning,UPI
+ORD-00306,2024-04-12,North,Technology,Monitor,6,10780.33,0.2,51745.58,47103.91,4641.67,Returning,Cash
+ORD-00118,2024-04-12,East,Furniture,Bookshelf,5,6924.28,0.0,34621.4,25007.37,9614.03,New,Card
+ORD-00462,2024-04-12,Central,Furniture,Filing Cabinet,4,7248.11,0.1,26093.2,17939.72,8153.48,Returning,UPI
+ORD-00769,2024-04-12,Central,Furniture,Office Chair,6,8683.74,0.0,52102.44,41088.5,11013.94,Returning,UPI
+ORD-00620,2024-04-12,East,Technology,Laptop,8,58603.1,0.05,445383.56,294585.86,150797.7,New,Net Banking
+ORD-00329,2024-04-13,North,Furniture,Filing Cabinet,4,5770.2,0.15,19618.68,15458.16,4160.52,Returning,UPI
+ORD-01187,2024-04-13,East,Technology,Mouse,1,619.95,0.2,495.96,391.14,104.82,Returning,Card
+ORD-01090,2024-04-13,North,Furniture,Desk,5,12375.41,0.2,49501.64,45975.66,3525.98,Returning,Card
+ORD-00834,2024-04-14,Central,Technology,Laptop,4,64820.1,0.0,259280.4,194516.03,64764.37,Returning,UPI
+ORD-00408,2024-04-15,South,Technology,Monitor,7,10528.43,0.0,73699.01,50122.16,23576.85,Returning,UPI
+ORD-00256,2024-04-15,South,Technology,Keyboard,6,1689.14,0.0,10134.84,6429.62,3705.22,Returning,UPI
+ORD-01063,2024-04-15,South,Furniture,Bookshelf,8,7001.59,0.1,50411.45,43161.68,7249.77,Returning,Net Banking
+ORD-00924,2024-04-15,North,Technology,Laptop,3,50928.34,0.1,137506.52,116897.21,20609.31,Returning,UPI
+ORD-00528,2024-04-15,South,Office Supplies,Notebook,3,87.7,0.1,236.79,198.32,38.47,New,Net Banking
+ORD-00522,2024-04-16,South,Office Supplies,Pen Set,1,156.65,0.05,148.82,123.84,24.98,New,UPI
+ORD-00975,2024-04-17,Central,Technology,Monitor,5,13482.36,0.05,64041.21,44958.39,19082.82,New,UPI
+ORD-00752,2024-04-17,South,Technology,Printer,4,8310.41,0.05,31579.56,24615.03,6964.53,Returning,Card
+ORD-00938,2024-04-18,Central,Technology,Laptop,4,55986.07,0.1,201549.85,177557.24,23992.61,Returning,UPI
+ORD-00457,2024-04-18,South,Technology,Printer,2,9062.14,0.15,15405.64,13976.57,1429.07,Returning,Card
+ORD-01104,2024-04-19,North,Office Supplies,Paper,4,332.65,0.15,1131.01,992.23,138.78,New,Card
+ORD-00357,2024-04-20,East,Office Supplies,Pen Set,5,159.26,0.1,716.67,596.42,120.25,Returning,Card
+ORD-00273,2024-04-20,Central,Office Supplies,Desk Organizer,7,467.87,0.15,2783.83,2128.32,655.51,Returning,Net Banking
+ORD-00182,2024-04-21,West,Office Supplies,Desk Organizer,1,473.79,0.0,473.79,339.82,133.97,New,Net Banking
+ORD-00390,2024-04-21,West,Furniture,Filing Cabinet,7,6335.67,0.15,37697.24,26889.99,10807.25,Returning,Card
+ORD-00536,2024-04-22,South,Furniture,Filing Cabinet,7,5856.74,0.0,40997.18,29183.28,11813.9,Returning,Card
+ORD-01046,2024-04-22,North,Office Supplies,Stapler,2,242.48,0.0,484.96,318.7,166.26,Returning,Net Banking
+ORD-00058,2024-04-22,East,Office Supplies,Pen Set,4,155.31,0.1,559.12,436.2,122.92,Returning,UPI
+ORD-00961,2024-04-22,West,Technology,Mouse,7,676.81,0.05,4500.79,3001.2,1499.59,Returning,UPI
+ORD-00884,2024-04-23,West,Technology,Monitor,5,10616.11,0.0,53080.55,34854.26,18226.29,New,Cash
+ORD-00533,2024-04-23,North,Technology,Printer,4,10362.98,0.0,41451.92,26144.62,15307.3,Returning,UPI
+ORD-00847,2024-04-24,Central,Office Supplies,Desk Organizer,6,488.57,0.1,2638.28,2326.63,311.65,Returning,UPI
+ORD-00750,2024-04-25,East,Technology,Laptop,5,54820.49,0.0,274102.45,196150.97,77951.48,New,Card
+ORD-00937,2024-04-25,South,Technology,Monitor,6,10621.7,0.0,63730.2,43346.77,20383.43,Returning,Cash
+ORD-00083,2024-04-27,South,Furniture,Office Chair,3,8807.29,0.1,23779.68,15743.71,8035.97,New,Cash
+ORD-00178,2024-04-27,East,Technology,Laptop,3,58438.77,0.1,157784.68,134361.65,23423.03,Returning,Net Banking
+ORD-00287,2024-04-27,Central,Office Supplies,Notebook,2,72.93,0.05,138.57,85.75,52.82,Returning,Net Banking
+ORD-01076,2024-04-29,North,Office Supplies,Pen Set,7,160.0,0.05,1064.0,834.75,229.25,Returning,Cash
+ORD-00350,2024-04-30,South,Technology,Mouse,1,658.35,0.1,592.51,501.91,90.6,Returning,UPI
+ORD-00532,2024-04-30,West,Office Supplies,Stapler,6,242.83,0.05,1384.13,1164.21,219.92,Returning,Cash
+ORD-00041,2024-04-30,South,Furniture,Desk,3,12108.7,0.05,34509.8,29432.85,5076.95,Returning,UPI
+ORD-00623,2024-04-30,East,Technology,Mouse,3,795.94,0.15,2029.65,1665.97,363.68,Returning,Net Banking
+ORD-00467,2024-05-01,East,Technology,Monitor,5,12662.31,0.1,56980.39,50474.9,6505.49,Returning,Card
+ORD-00168,2024-05-01,Central,Office Supplies,Pen Set,4,176.94,0.0,707.76,459.23,248.53,New,UPI
+ORD-00187,2024-05-01,South,Office Supplies,Notebook,3,76.85,0.15,195.97,162.5,33.47,Returning,Cash
+ORD-01078,2024-05-01,West,Office Supplies,Stapler,6,196.86,0.1,1063.04,905.3,157.74,Returning,UPI
+ORD-00703,2024-05-02,West,Technology,Monitor,7,13033.55,0.0,91234.85,57189.16,34045.69,New,UPI
+ORD-00685,2024-05-03,East,Technology,Keyboard,8,1612.01,0.15,10961.67,7962.25,2999.42,Returning,Card
+ORD-00262,2024-05-04,North,Furniture,Bookshelf,7,7376.82,0.1,46473.97,39204.18,7269.79,Returning,Card
+ORD-01193,2024-05-04,North,Office Supplies,Desk Organizer,8,448.17,0.05,3406.09,2593.89,812.2,Returning,Card
+ORD-00704,2024-05-05,North,Technology,Mouse,1,705.37,0.1,634.83,438.98,195.85,Returning,UPI
+ORD-01032,2024-05-06,South,Furniture,Office Chair,2,9146.25,0.15,15548.62,11090.49,4458.13,Returning,Net Banking
+ORD-00908,2024-05-06,East,Furniture,Bookshelf,2,5981.6,0.2,9570.56,8591.32,979.24,Returning,UPI
+ORD-00411,2024-05-07,North,Office Supplies,Pen Set,3,155.79,0.0,467.37,277.06,190.31,New,Card
+ORD-00259,2024-05-07,South,Furniture,Office Chair,7,8283.28,0.0,57982.96,40723.54,17259.42,Returning,UPI
+ORD-00544,2024-05-07,West,Technology,Laptop,1,49332.44,0.0,49332.44,30180.23,19152.21,New,Net Banking
+ORD-00761,2024-05-08,Central,Technology,Printer,4,9709.86,0.0,38839.44,29261.9,9577.54,Returning,Net Banking
+ORD-01174,2024-05-09,West,Office Supplies,Stapler,8,235.26,0.1,1693.87,1328.82,365.05,Returning,Net Banking
+ORD-00661,2024-05-09,South,Technology,Printer,1,9172.97,0.0,9172.97,6777.92,2395.05,New,UPI
+ORD-00230,2024-05-09,Central,Furniture,Desk,5,12050.58,0.0,60252.9,40778.3,19474.6,New,UPI
+ORD-00392,2024-05-10,West,Technology,Laptop,6,61185.12,0.0,367110.72,265098.9,102011.82,New,UPI
+ORD-00251,2024-05-11,South,Technology,Mouse,2,639.59,0.0,1279.18,1031.78,247.4,New,UPI
+ORD-00349,2024-05-11,Central,Furniture,Office Chair,6,9442.77,0.05,53823.79,34852.02,18971.77,New,UPI
+ORD-00564,2024-05-12,East,Office Supplies,Stapler,8,216.2,0.0,1729.6,1175.02,554.58,Returning,Cash
+ORD-00469,2024-05-12,South,Technology,Mouse,7,773.06,0.05,5140.85,4135.87,1004.98,Returning,Net Banking
+ORD-01106,2024-05-12,North,Office Supplies,Notebook,5,88.69,0.1,399.11,337.23,61.88,New,UPI
+ORD-00912,2024-05-13,North,Technology,Printer,8,9436.06,0.0,75488.48,50264.81,25223.67,New,Cash
+ORD-00635,2024-05-13,East,Office Supplies,Stapler,5,217.25,0.0,1086.25,843.56,242.69,New,UPI
+ORD-00023,2024-05-13,East,Technology,Printer,2,8173.07,0.0,16346.14,11913.65,4432.49,Returning,Card
+ORD-00253,2024-05-17,West,Office Supplies,Notebook,4,69.34,0.15,235.76,219.69,16.07,Returning,UPI
+ORD-00072,2024-05-18,Central,Office Supplies,Desk Organizer,1,429.77,0.05,408.28,293.08,115.2,New,Card
+ORD-01178,2024-05-19,Central,Office Supplies,Stapler,3,223.03,0.0,669.09,482.14,186.95,Returning,Net Banking
+ORD-00888,2024-05-20,East,Furniture,Bookshelf,6,6062.87,0.05,34558.36,29026.47,5531.89,Returning,UPI
+ORD-01113,2024-05-20,East,Technology,Laptop,1,48001.49,0.1,43201.34,36895.02,6306.32,New,Net Banking
+ORD-00523,2024-05-20,West,Technology,Mouse,4,663.96,0.1,2390.26,1696.72,693.54,Returning,Net Banking
+ORD-01115,2024-05-21,East,Furniture,Office Chair,6,9049.78,0.0,54298.68,39552.99,14745.69,New,Net Banking
+ORD-00543,2024-05-22,West,Furniture,Bookshelf,7,6736.2,0.15,40080.39,30446.39,9634.0,New,UPI
+ORD-00052,2024-05-22,North,Furniture,Filing Cabinet,7,7153.68,0.0,50075.76,29646.13,20429.63,New,Net Banking
+ORD-00398,2024-05-23,North,Office Supplies,Pen Set,2,165.4,0.1,297.72,223.76,73.96,Returning,Cash
+ORD-00993,2024-05-23,West,Technology,Laptop,4,62000.82,0.05,235603.12,199264.82,36338.3,Returning,Cash
+ORD-00838,2024-05-24,North,Office Supplies,Paper,8,304.76,0.1,2194.27,1646.84,547.43,Returning,Cash
+ORD-00102,2024-05-25,North,Office Supplies,Notebook,5,85.64,0.0,428.2,311.94,116.26,New,Card
+ORD-00426,2024-05-25,West,Furniture,Filing Cabinet,5,5723.31,0.0,28616.55,16757.56,11858.99,New,Card
+ORD-01085,2024-05-26,North,Technology,Laptop,5,53617.73,0.05,254684.22,204595.88,50088.34,Returning,UPI
+ORD-00653,2024-05-27,South,Technology,Printer,6,8818.44,0.0,52910.64,41614.38,11296.26,Returning,UPI
+ORD-00224,2024-05-27,Central,Office Supplies,Stapler,5,189.64,0.05,900.79,599.17,301.62,Returning,Card
+ORD-00872,2024-05-27,South,Furniture,Desk,1,15026.7,0.0,15026.7,9554.81,5471.89,Returning,UPI
+ORD-00339,2024-05-27,North,Office Supplies,Paper,7,304.06,0.1,1915.58,1426.83,488.75,New,Cash
+ORD-00664,2024-05-27,South,Office Supplies,Notebook,7,71.38,0.2,399.73,370.96,28.77,Returning,Net Banking
+ORD-00009,2024-05-27,East,Technology,Keyboard,8,1367.86,0.0,10942.88,7244.87,3698.01,Returning,Cash
+ORD-00735,2024-06-01,West,Office Supplies,Pen Set,8,133.9,0.0,1071.2,775.63,295.57,Returning,UPI
+ORD-01072,2024-06-01,North,Office Supplies,Paper,4,352.8,0.0,1411.2,951.39,459.81,Returning,UPI
+ORD-00142,2024-06-05,North,Furniture,Desk,3,12648.17,0.1,34150.06,29137.49,5012.57,New,Cash
+ORD-00964,2024-06-07,Central,Technology,Mouse,5,642.78,0.1,2892.51,1977.13,915.38,Returning,UPI
+ORD-00903,2024-06-08,East,Technology,Printer,2,10531.37,0.15,17903.33,16894.59,1008.74,Returning,Card
+ORD-00363,2024-06-12,South,Technology,Laptop,6,48597.42,0.0,291584.52,190898.5,100686.02,Returning,Net Banking
+ORD-00976,2024-06-13,Central,Office Supplies,Desk Organizer,8,528.09,0.15,3591.01,2502.0,1089.01,Returning,Card
+ORD-00078,2024-06-14,South,Technology,Mouse,6,768.59,0.0,4611.54,2769.86,1841.68,New,UPI
+ORD-00032,2024-06-14,West,Office Supplies,Stapler,5,228.16,0.1,1026.72,930.92,95.8,Returning,Card
+ORD-00567,2024-06-15,North,Technology,Keyboard,2,1599.68,0.0,3199.36,2451.04,748.32,Returning,Net Banking
+ORD-00412,2024-06-16,North,Furniture,Bookshelf,1,6168.42,0.0,6168.42,4987.47,1180.95,Returning,UPI
+ORD-00326,2024-06-17,West,Technology,Mouse,5,682.72,0.15,2901.56,2606.4,295.16,Returning,Net Banking
+ORD-01112,2024-06-18,Central,Office Supplies,Stapler,6,256.59,0.0,1539.54,899.51,640.03,Returning,Cash
+ORD-00626,2024-06-18,West,Technology,Laptop,5,52777.64,0.05,250693.79,207690.41,43003.38,Returning,Net Banking
+ORD-00486,2024-06-18,West,Furniture,Office Chair,6,9421.35,0.15,48048.89,39247.93,8800.96,Returning,Net Banking
+ORD-00148,2024-06-19,East,Office Supplies,Desk Organizer,6,529.01,0.0,3174.06,2155.09,1018.97,Returning,UPI
+ORD-00637,2024-06-20,East,Technology,Keyboard,8,1289.96,0.05,9803.7,7595.81,2207.89,New,Net Banking
+ORD-00719,2024-06-21,West,Furniture,Bookshelf,1,6823.21,0.2,5458.57,4748.84,709.73,Returning,Cash
+ORD-00510,2024-06-21,East,Technology,Mouse,6,665.44,0.0,3992.64,2903.7,1088.94,New,Card
+ORD-00566,2024-06-21,North,Technology,Printer,7,10830.44,0.05,72022.43,48974.01,23048.42,Returning,UPI
+ORD-00327,2024-06-21,South,Office Supplies,Notebook,4,84.96,0.15,288.86,217.39,71.47,New,Card
+ORD-00189,2024-06-23,East,Technology,Keyboard,3,1344.19,0.05,3830.94,2739.91,1091.03,New,UPI
+ORD-00854,2024-06-23,West,Office Supplies,Desk Organizer,5,492.86,0.15,2094.66,1783.36,311.3,Returning,Cash
+ORD-00097,2024-06-23,Central,Furniture,Office Chair,4,7240.35,0.1,26065.26,19096.33,6968.93,New,Card
+ORD-01047,2024-06-23,Central,Technology,Laptop,4,59092.86,0.0,236371.44,182039.3,54332.14,New,UPI
+ORD-00832,2024-06-24,East,Office Supplies,Paper,3,316.25,0.0,948.75,695.13,253.62,Returning,Cash
+ORD-00384,2024-06-24,East,Furniture,Desk,4,13897.39,0.15,47251.13,44370.04,2881.09,Returning,Card
+ORD-00593,2024-06-24,North,Technology,Monitor,2,11452.28,0.0,22904.56,14635.75,8268.81,New,Net Banking
+ORD-01124,2024-06-26,West,Furniture,Desk,7,14320.92,0.1,90221.8,78039.42,12182.38,New,UPI
+ORD-00315,2024-06-27,North,Technology,Mouse,2,597.73,0.0,1195.46,955.61,239.85,Returning,UPI
+ORD-00857,2024-06-27,South,Office Supplies,Paper,8,336.46,0.05,2557.1,1626.07,931.03,Returning,UPI
+ORD-01107,2024-06-27,North,Technology,Keyboard,2,1424.88,0.0,2849.76,1772.58,1077.18,Returning,Net Banking
+ORD-00119,2024-06-28,West,Technology,Keyboard,8,1507.16,0.15,10248.69,8369.38,1879.31,Returning,Card
+ORD-01013,2024-06-28,North,Office Supplies,Desk Organizer,7,399.42,0.15,2376.55,2228.2,148.35,Returning,UPI
+ORD-00831,2024-06-28,West,Furniture,Bookshelf,1,7939.47,0.1,7145.52,6023.88,1121.64,Returning,UPI
+ORD-00989,2024-06-28,East,Office Supplies,Paper,6,375.68,0.0,2254.08,1308.59,945.49,Returning,Net Banking
+ORD-00508,2024-06-29,East,Technology,Mouse,7,732.57,0.15,4358.79,3436.5,922.29,Returning,UPI
+ORD-00925,2024-06-30,West,Technology,Mouse,1,685.39,0.0,685.39,452.41,232.98,Returning,Net Banking
+ORD-00483,2024-07-01,East,Technology,Laptop,6,48041.71,0.2,230600.21,214540.77,16059.44,New,UPI
+ORD-00617,2024-07-01,West,Technology,Monitor,5,10591.11,0.0,52955.55,36821.23,16134.32,New,UPI
+ORD-00568,2024-07-01,North,Technology,Monitor,7,13960.31,0.05,92836.06,71459.97,21376.09,New,UPI
+ORD-00696,2024-07-03,East,Office Supplies,Paper,4,389.18,0.0,1556.72,978.33,578.39,New,UPI
+ORD-00919,2024-07-04,North,Office Supplies,Pen Set,3,128.47,0.0,385.41,225.54,159.87,Returning,Net Banking
+ORD-00346,2024-07-05,South,Technology,Laptop,5,50289.78,0.0,251448.9,179238.69,72210.21,Returning,Card
+ORD-00933,2024-07-06,Central,Furniture,Bookshelf,8,7846.95,0.1,56498.04,45693.58,10804.46,New,Net Banking
+ORD-01179,2024-07-08,North,Furniture,Filing Cabinet,3,6813.49,0.05,19418.45,12726.46,6691.99,Returning,Net Banking
+ORD-00211,2024-07-09,North,Furniture,Bookshelf,4,7853.24,0.0,31412.96,25530.73,5882.23,Returning,Net Banking
+ORD-00380,2024-07-10,Central,Furniture,Desk,1,13455.42,0.1,12109.88,10247.26,1862.62,New,Net Banking
+ORD-00209,2024-07-11,North,Furniture,Desk,3,13714.44,0.05,39086.15,32546.79,6539.36,Returning,Card
+ORD-00206,2024-07-13,Central,Office Supplies,Paper,6,400.93,0.05,2285.3,1837.98,447.32,Returning,UPI
+ORD-00292,2024-07-13,South,Furniture,Office Chair,3,9165.74,0.1,24747.5,19506.54,5240.96,Returning,UPI
+ORD-00618,2024-07-13,South,Technology,Keyboard,1,1671.12,0.15,1420.45,1132.06,288.39,Returning,Net Banking
+ORD-01123,2024-07-15,East,Office Supplies,Pen Set,6,146.9,0.1,793.26,683.87,109.39,Returning,Cash
+ORD-00509,2024-07-15,Central,Furniture,Bookshelf,1,7665.15,0.0,7665.15,4918.61,2746.54,Returning,UPI
+ORD-01011,2024-07-15,Central,Office Supplies,Stapler,6,228.5,0.05,1302.45,924.14,378.31,Returning,Card
+ORD-00779,2024-07-16,West,Furniture,Office Chair,5,8106.32,0.15,34451.86,29101.84,5350.02,Returning,Net Banking
+ORD-00890,2024-07-16,South,Office Supplies,Notebook,6,90.7,0.15,462.57,318.38,144.19,New,Net Banking
+ORD-00744,2024-07-16,East,Furniture,Filing Cabinet,7,7296.82,0.1,45969.97,34028.21,11941.76,New,Card
+ORD-00216,2024-07-17,Central,Furniture,Filing Cabinet,7,5449.56,0.0,38146.92,30636.24,7510.68,Returning,UPI
+ORD-00505,2024-07-19,East,Furniture,Filing Cabinet,3,5730.51,0.05,16331.95,13445.23,2886.72,New,UPI
+ORD-00281,2024-07-20,North,Office Supplies,Stapler,5,215.16,0.1,968.22,807.17,161.05,Returning,UPI
+ORD-00143,2024-07-20,East,Office Supplies,Pen Set,7,138.77,0.0,971.39,765.63,205.76,Returning,Net Banking
+ORD-00039,2024-07-21,North,Furniture,Desk,4,12505.72,0.0,50022.88,37231.77,12791.11,Returning,UPI
+ORD-00111,2024-07-21,North,Furniture,Office Chair,1,7442.21,0.1,6697.99,5113.23,1584.76,Returning,UPI
+ORD-00950,2024-07-21,East,Office Supplies,Notebook,4,73.18,0.15,248.81,173.77,75.04,Returning,Net Banking
+ORD-01192,2024-07-21,Central,Furniture,Bookshelf,1,6769.72,0.15,5754.26,4309.59,1444.67,Returning,UPI
+ORD-00413,2024-07-22,Central,Technology,Monitor,5,10565.34,0.05,50185.36,40173.02,10012.34,New,UPI
+ORD-01028,2024-07-23,West,Furniture,Bookshelf,7,6225.89,0.1,39223.11,32257.2,6965.91,New,Cash
+ORD-00399,2024-07-23,East,Office Supplies,Desk Organizer,4,454.41,0.1,1635.88,1181.87,454.01,New,Net Banking
+ORD-00314,2024-07-24,Central,Office Supplies,Paper,6,315.24,0.1,1702.3,1164.2,538.1,Returning,Card
+ORD-00152,2024-07-24,Central,Technology,Printer,5,10413.92,0.15,44259.16,32898.72,11360.44,Returning,Net Banking
+ORD-00573,2024-07-25,South,Technology,Printer,3,9461.0,0.0,28383.0,21175.94,7207.06,New,Card
+ORD-00534,2024-07-26,South,Technology,Printer,1,10028.37,0.15,8524.11,8190.99,333.12,Returning,Card
+ORD-00814,2024-07-26,East,Office Supplies,Pen Set,5,139.09,0.1,625.91,566.8,59.11,New,Card
+ORD-00299,2024-07-26,North,Office Supplies,Desk Organizer,6,422.66,0.0,2535.96,1498.65,1037.31,Returning,Card
+ORD-00450,2024-07-28,North,Furniture,Office Chair,1,9900.55,0.0,9900.55,6982.39,2918.16,New,UPI
+ORD-00096,2024-07-29,North,Technology,Monitor,5,12894.46,0.05,61248.68,37804.48,23444.2,Returning,Net Banking
+ORD-00855,2024-07-29,East,Furniture,Filing Cabinet,7,5380.17,0.0,37661.19,26618.56,11042.63,Returning,UPI
+ORD-00481,2024-07-29,Central,Technology,Laptop,7,48670.53,0.1,306624.34,258614.98,48009.36,New,UPI
+ORD-00841,2024-07-29,West,Furniture,Filing Cabinet,5,6693.57,0.0,33467.85,23247.99,10219.86,Returning,Net Banking
+ORD-00660,2024-07-29,East,Furniture,Filing Cabinet,1,5863.44,0.2,4690.75,4275.62,415.13,Returning,Card
+ORD-00495,2024-07-30,North,Technology,Monitor,5,11563.26,0.15,49143.86,42239.84,6904.02,Returning,UPI
+ORD-00342,2024-07-31,South,Office Supplies,Pen Set,4,176.12,0.2,563.58,432.7,130.88,Returning,Card
+ORD-01114,2024-08-01,North,Furniture,Bookshelf,4,6631.74,0.05,25200.61,17484.35,7716.26,Returning,Card
+ORD-00154,2024-08-02,East,Furniture,Bookshelf,1,7429.41,0.0,7429.41,5892.52,1536.89,Returning,UPI
+ORD-00796,2024-08-03,East,Office Supplies,Paper,5,377.23,0.05,1791.84,1321.08,470.76,Returning,Cash
+ORD-00271,2024-08-03,Central,Furniture,Bookshelf,5,6741.41,0.0,33707.05,21502.25,12204.8,Returning,Cash
+ORD-00638,2024-08-04,Central,Technology,Mouse,5,645.62,0.1,2905.29,2479.24,426.05,New,UPI
+ORD-00419,2024-08-04,West,Office Supplies,Pen Set,3,163.37,0.1,441.1,336.16,104.94,New,Net Banking
+ORD-00353,2024-08-06,Central,Office Supplies,Desk Organizer,5,519.0,0.0,2595.0,1576.62,1018.38,New,Net Banking
+ORD-00971,2024-08-06,North,Technology,Laptop,6,60856.64,0.2,292111.87,294893.39,-2781.52,New,UPI
+ORD-00263,2024-08-06,South,Furniture,Desk,1,12361.78,0.1,11125.6,10123.47,1002.13,Returning,Net Banking
+ORD-00442,2024-08-07,Central,Furniture,Bookshelf,6,7131.12,0.05,40647.38,33703.26,6944.12,Returning,UPI
+ORD-00928,2024-08-07,West,Technology,Printer,6,10957.73,0.0,65746.38,43206.82,22539.56,Returning,Cash
+ORD-00802,2024-08-08,North,Technology,Laptop,3,59730.97,0.0,179192.91,125843.54,53349.37,New,Cash
+ORD-00190,2024-08-08,South,Furniture,Bookshelf,3,7454.58,0.0,22363.74,13044.92,9318.82,New,Card
+ORD-00307,2024-08-08,North,Technology,Monitor,8,11007.89,0.1,79256.81,59955.14,19301.67,Returning,UPI
+ORD-00136,2024-08-09,Central,Furniture,Desk,6,12884.41,0.0,77306.46,55434.93,21871.53,Returning,UPI
+ORD-00952,2024-08-10,Central,Technology,Mouse,1,686.63,0.1,617.97,470.81,147.16,New,Card
+ORD-01155,2024-08-10,East,Technology,Monitor,5,13764.04,0.0,68820.2,47016.03,21804.17,New,Net Banking
+ORD-01105,2024-08-11,West,Office Supplies,Pen Set,8,158.9,0.0,1271.2,889.75,381.45,New,Card
+ORD-00226,2024-08-11,South,Technology,Laptop,3,64393.07,0.1,173861.29,140349.58,33511.71,New,UPI
+ORD-01186,2024-08-12,Central,Office Supplies,Pen Set,7,147.14,0.2,823.98,816.11,7.87,Returning,UPI
+ORD-00239,2024-08-13,Central,Office Supplies,Notebook,8,69.18,0.1,498.1,330.54,167.56,Returning,UPI
+ORD-00526,2024-08-14,South,Technology,Laptop,1,47633.31,0.0,47633.31,38941.09,8692.22,Returning,UPI
+ORD-00400,2024-08-14,North,Technology,Printer,3,11202.71,0.15,28566.91,26613.72,1953.19,Returning,Card
+ORD-00333,2024-08-14,Central,Office Supplies,Notebook,8,90.45,0.2,578.88,500.53,78.35,New,UPI
+ORD-01060,2024-08-15,South,Office Supplies,Notebook,7,81.31,0.1,512.25,405.4,106.85,Returning,Card
+ORD-00749,2024-08-16,South,Technology,Keyboard,6,1464.08,0.05,8345.26,5617.17,2728.09,Returning,Card
+ORD-00088,2024-08-16,North,Furniture,Office Chair,4,9615.93,0.1,34617.35,29876.85,4740.5,Returning,Cash
+ORD-01014,2024-08-17,South,Furniture,Bookshelf,8,6000.77,0.2,38404.93,30829.32,7575.61,Returning,UPI
+ORD-01034,2024-08-17,North,Technology,Keyboard,1,1722.44,0.15,1464.07,1332.86,131.21,New,Card
+ORD-00748,2024-08-17,North,Technology,Keyboard,3,1610.29,0.0,4830.87,3138.02,1692.85,New,Net Banking
+ORD-00447,2024-08-17,North,Office Supplies,Pen Set,2,132.01,0.15,224.42,171.84,52.58,Returning,Cash
+ORD-00799,2024-08-18,West,Technology,Keyboard,1,1753.54,0.15,1490.51,1233.24,257.27,Returning,Card
+ORD-00368,2024-08-18,East,Technology,Laptop,2,53217.16,0.05,101112.6,74008.7,27103.9,Returning,Card
+ORD-00988,2024-08-18,West,Technology,Keyboard,7,1622.68,0.05,10790.82,8810.79,1980.03,Returning,Card
+ORD-00309,2024-08-18,South,Office Supplies,Desk Organizer,2,461.71,0.1,831.08,636.7,194.38,New,Net Banking
+ORD-01177,2024-08-19,Central,Technology,Keyboard,1,1556.46,0.0,1556.46,1128.48,427.98,New,Card
+ORD-00338,2024-08-19,Central,Office Supplies,Notebook,6,79.27,0.15,404.28,287.08,117.2,New,Net Banking
+ORD-00968,2024-08-19,South,Furniture,Bookshelf,1,7779.67,0.0,7779.67,4964.48,2815.19,Returning,Net Banking
+ORD-00525,2024-08-20,North,Office Supplies,Stapler,3,234.48,0.05,668.27,492.94,175.33,Returning,Net Banking
+ORD-00554,2024-08-20,North,Office Supplies,Notebook,8,73.19,0.05,556.24,390.77,165.47,Returning,Cash
+ORD-00403,2024-08-21,East,Office Supplies,Paper,3,315.95,0.0,947.85,769.11,178.74,New,Card
+ORD-00321,2024-08-22,South,Office Supplies,Stapler,5,204.78,0.1,921.51,614.62,306.89,Returning,UPI
+ORD-00167,2024-08-22,North,Furniture,Office Chair,3,9024.58,0.0,27073.74,20638.7,6435.04,Returning,Card
+ORD-00595,2024-08-22,East,Technology,Laptop,5,56725.85,0.1,255266.33,168281.95,86984.38,New,UPI
+ORD-00607,2024-08-23,North,Office Supplies,Notebook,8,80.76,0.15,549.17,417.65,131.52,New,Card
+ORD-00066,2024-08-25,East,Furniture,Bookshelf,6,6504.92,0.1,35126.57,25347.21,9779.36,New,Card
+ORD-00632,2024-08-27,South,Technology,Mouse,4,774.16,0.1,2786.98,2290.91,496.07,Returning,UPI
+ORD-00646,2024-08-27,North,Office Supplies,Notebook,7,71.41,0.1,449.88,388.14,61.74,Returning,Cash
+ORD-01095,2024-08-27,Central,Furniture,Filing Cabinet,1,6883.32,0.15,5850.82,5446.79,404.03,Returning,Card
+ORD-00254,2024-08-28,East,Office Supplies,Paper,6,301.41,0.1,1627.61,1461.45,166.16,Returning,UPI
+ORD-01145,2024-08-29,North,Furniture,Bookshelf,1,6876.14,0.2,5500.91,5231.86,269.05,Returning,Card
+ORD-00077,2024-08-29,East,Furniture,Bookshelf,6,6544.71,0.1,35341.43,27527.16,7814.27,Returning,UPI
+ORD-00294,2024-08-30,West,Office Supplies,Paper,7,412.8,0.05,2745.12,1718.48,1026.64,Returning,UPI
+ORD-01030,2024-08-31,East,Technology,Keyboard,7,1293.09,0.05,8599.05,5387.61,3211.44,Returning,Net Banking
+ORD-00487,2024-08-31,South,Technology,Keyboard,7,1285.29,0.0,8997.03,6946.14,2050.89,New,UPI
+ORD-01069,2024-08-31,Central,Technology,Laptop,6,58417.01,0.0,350502.06,212968.65,137533.41,Returning,Card
+ORD-00738,2024-08-31,North,Furniture,Desk,1,13228.23,0.1,11905.41,9974.45,1930.96,New,UPI
+ORD-00169,2024-09-01,West,Furniture,Filing Cabinet,8,7296.11,0.05,55450.44,42805.78,12644.66,Returning,UPI
+ORD-00371,2024-09-01,North,Furniture,Bookshelf,1,8064.57,0.05,7661.34,6524.43,1136.91,Returning,Cash
+ORD-00627,2024-09-03,West,Furniture,Desk,8,13015.31,0.0,104122.48,62704.03,41418.45,Returning,Net Banking
+ORD-00199,2024-09-04,West,Technology,Keyboard,3,1447.69,0.1,3908.76,3005.24,903.52,Returning,Card
+ORD-01142,2024-09-04,East,Technology,Printer,2,9095.03,0.15,15461.55,13512.94,1948.61,Returning,Card
+ORD-01176,2024-09-04,Central,Office Supplies,Pen Set,4,155.27,0.0,621.08,470.06,151.02,Returning,Cash
+ORD-01160,2024-09-05,North,Technology,Keyboard,2,1469.19,0.0,2938.38,2362.96,575.42,Returning,UPI
+ORD-00991,2024-09-07,North,Furniture,Bookshelf,4,7635.21,0.2,24432.67,22051.01,2381.66,New,Card
+ORD-00197,2024-09-07,South,Office Supplies,Notebook,4,75.38,0.15,256.29,203.1,53.19,Returning,UPI
+ORD-00139,2024-09-10,North,Furniture,Bookshelf,4,8082.93,0.0,32331.72,24415.48,7916.24,New,Card
+ORD-00268,2024-09-10,North,Office Supplies,Paper,4,314.15,0.1,1130.94,798.96,331.98,Returning,UPI
+ORD-00979,2024-09-13,Central,Technology,Laptop,2,50903.56,0.0,101807.12,74266.69,27540.43,New,Card
+ORD-00044,2024-09-15,North,Furniture,Office Chair,5,7935.38,0.0,39676.9,31125.1,8551.8,Returning,Net Banking
+ORD-00521,2024-09-18,East,Technology,Mouse,4,737.78,0.05,2803.56,1804.18,999.38,Returning,UPI
+ORD-00765,2024-09-20,Central,Furniture,Office Chair,8,8653.33,0.05,65765.31,52550.34,13214.97,Returning,UPI
+ORD-00998,2024-09-20,Central,Office Supplies,Paper,6,321.81,0.1,1737.77,1155.54,582.23,Returning,UPI
+ORD-00194,2024-09-21,South,Technology,Laptop,7,64675.8,0.0,452730.6,311751.15,140979.45,Returning,UPI
+ORD-00301,2024-09-22,South,Furniture,Desk,4,15665.51,0.0,62662.04,47744.01,14918.03,Returning,Card
+ORD-00053,2024-09-22,East,Furniture,Office Chair,7,9451.15,0.0,66158.05,53039.44,13118.61,Returning,UPI
+ORD-00746,2024-09-22,West,Furniture,Bookshelf,7,7889.91,0.0,55229.37,34615.63,20613.74,Returning,UPI
+ORD-01052,2024-09-23,West,Furniture,Office Chair,4,9576.08,0.2,30643.46,22799.57,7843.89,Returning,Net Banking
+ORD-00201,2024-09-24,North,Office Supplies,Pen Set,2,167.44,0.15,284.65,242.98,41.67,Returning,Cash
+ORD-00063,2024-09-24,West,Office Supplies,Paper,4,376.67,0.0,1506.68,1018.54,488.14,Returning,Card
+ORD-00630,2024-09-24,South,Furniture,Desk,7,12299.56,0.1,77487.23,67785.65,9701.58,New,UPI
+ORD-01138,2024-09-24,West,Technology,Printer,2,8368.57,0.1,15063.43,11393.92,3669.51,Returning,UPI
+ORD-00393,2024-09-25,West,Office Supplies,Stapler,5,251.32,0.0,1256.6,828.36,428.24,Returning,Cash
+ORD-00628,2024-09-25,North,Technology,Keyboard,2,1587.95,0.2,2540.72,2066.53,474.19,New,UPI
+ORD-00332,2024-09-27,West,Office Supplies,Pen Set,7,143.16,0.0,1002.12,690.33,311.79,Returning,Cash
+ORD-00068,2024-09-27,North,Office Supplies,Notebook,2,88.44,0.0,176.88,119.15,57.73,Returning,UPI
+ORD-00909,2024-09-27,South,Office Supplies,Pen Set,6,132.21,0.05,753.6,585.4,168.2,New,Net Banking
+ORD-01151,2024-09-27,Central,Office Supplies,Desk Organizer,8,497.6,0.1,3582.72,2681.77,900.95,Returning,Card
+ORD-00022,2024-09-27,East,Technology,Monitor,4,13017.77,0.0,52071.08,30793.26,21277.82,New,Cash
+ORD-01044,2024-09-28,South,Office Supplies,Pen Set,2,154.8,0.1,278.64,196.95,81.69,Returning,Card
+ORD-00374,2024-09-29,West,Office Supplies,Desk Organizer,4,392.72,0.15,1335.25,1108.45,226.8,Returning,Net Banking
+ORD-00576,2024-09-29,South,Office Supplies,Notebook,7,89.51,0.1,563.91,463.85,100.06,Returning,UPI
+ORD-00498,2024-09-30,Central,Office Supplies,Paper,2,309.25,0.15,525.73,368.77,156.96,Returning,Net Banking
+ORD-00913,2024-10-01,West,Office Supplies,Stapler,7,238.83,0.0,1671.81,989.06,682.75,Returning,UPI
+ORD-00770,2024-10-01,West,Furniture,Desk,1,15970.98,0.0,15970.98,12993.98,2977.0,Returning,UPI
+ORD-00634,2024-10-04,South,Office Supplies,Notebook,7,92.11,0.1,580.29,475.75,104.54,Returning,Cash
+ORD-00379,2024-10-04,South,Furniture,Filing Cabinet,3,5929.51,0.0,17788.53,12862.84,4925.69,New,UPI
+ORD-00188,2024-10-05,North,Office Supplies,Desk Organizer,2,513.94,0.05,976.49,631.11,345.38,New,Card
+ORD-00758,2024-10-06,North,Office Supplies,Stapler,4,242.88,0.0,971.52,654.31,317.21,New,Net Banking
+ORD-01017,2024-10-07,East,Technology,Printer,7,9103.17,0.15,54163.86,41056.97,13106.89,Returning,UPI
+ORD-01159,2024-10-07,Central,Technology,Mouse,7,724.48,0.0,5071.36,3038.19,2033.17,Returning,Net Banking
+ORD-00614,2024-10-08,East,Office Supplies,Desk Organizer,2,420.71,0.0,841.42,522.4,319.02,Returning,UPI
+ORD-00094,2024-10-09,South,Office Supplies,Pen Set,8,138.12,0.05,1049.71,841.24,208.47,New,Net Banking
+ORD-01066,2024-10-10,West,Furniture,Desk,8,14323.48,0.0,114587.84,90428.48,24159.36,Returning,UPI
+ORD-00809,2024-10-12,West,Technology,Mouse,8,626.37,0.15,4259.32,3213.12,1046.2,Returning,Card
+ORD-01173,2024-10-12,South,Furniture,Desk,7,14454.17,0.0,101179.19,76686.26,24492.93,Returning,Net Banking
+ORD-01094,2024-10-13,East,Technology,Keyboard,3,1362.95,0.0,4088.85,2496.96,1591.89,New,Net Banking
+ORD-00552,2024-10-14,Central,Technology,Monitor,8,13153.94,0.1,94708.37,62285.31,32423.06,New,Card
+ORD-01168,2024-10-17,West,Office Supplies,Stapler,2,209.55,0.2,335.28,308.33,26.95,Returning,UPI
+ORD-00440,2024-10-17,Central,Furniture,Office Chair,7,8964.33,0.0,62750.31,42420.21,20330.1,New,UPI
+ORD-00957,2024-10-19,Central,Technology,Monitor,1,10549.15,0.2,8439.32,7850.39,588.93,New,Net Banking
+ORD-00027,2024-10-20,South,Furniture,Desk,1,12664.55,0.1,11398.09,9497.68,1900.41,New,Cash
+ORD-00585,2024-10-21,North,Office Supplies,Stapler,2,209.56,0.0,419.12,273.99,145.13,Returning,UPI
+ORD-00942,2024-10-21,East,Technology,Mouse,4,692.65,0.2,2216.48,2041.87,174.61,Returning,UPI
+ORD-01131,2024-10-23,West,Technology,Monitor,7,12925.07,0.0,90475.49,59763.0,30712.49,New,UPI
+ORD-00687,2024-10-23,South,Technology,Laptop,2,64064.7,0.2,102503.52,104064.03,-1560.51,Returning,Net Banking
+ORD-00164,2024-10-23,West,Furniture,Filing Cabinet,8,5417.01,0.05,41169.28,30143.8,11025.48,Returning,Card
+ORD-00163,2024-10-25,West,Furniture,Office Chair,7,8550.52,0.05,56860.96,43617.3,13243.66,Returning,Card
+ORD-00962,2024-10-25,North,Office Supplies,Stapler,8,196.65,0.05,1494.54,1177.28,317.26,New,Card
+ORD-00144,2024-10-25,West,Technology,Monitor,1,13916.51,0.1,12524.86,9545.24,2979.62,Returning,Card
+ORD-00065,2024-10-26,North,Technology,Keyboard,8,1732.32,0.15,11779.78,11291.53,488.25,Returning,Net Banking
+ORD-00373,2024-10-26,Central,Technology,Monitor,6,14057.47,0.0,84344.82,63908.65,20436.17,New,UPI
+ORD-00907,2024-10-27,Central,Office Supplies,Paper,4,334.39,0.2,1070.05,1022.75,47.3,New,UPI
+ORD-00960,2024-10-27,West,Furniture,Bookshelf,7,7648.62,0.0,53540.34,42309.68,11230.66,New,UPI
+ORD-00496,2024-10-28,North,Office Supplies,Paper,3,369.07,0.15,941.13,851.54,89.59,Returning,UPI
+ORD-01191,2024-10-30,South,Furniture,Office Chair,5,7457.38,0.1,33558.21,23973.84,9584.37,Returning,Cash
+ORD-00572,2024-10-30,Central,Furniture,Office Chair,6,9596.51,0.0,57579.06,43000.57,14578.49,Returning,Cash
+ORD-00248,2024-10-30,West,Office Supplies,Stapler,7,226.02,0.1,1423.93,956.07,467.86,New,Card
+ORD-01043,2024-10-30,South,Office Supplies,Stapler,8,249.21,0.0,1993.68,1201.09,792.59,Returning,Card
+ORD-01079,2024-10-31,West,Technology,Keyboard,7,1401.99,0.0,9813.93,7635.74,2178.19,New,UPI
+ORD-00624,2024-10-31,South,Office Supplies,Desk Organizer,4,494.84,0.05,1880.39,1489.91,390.48,New,Net Banking
+ORD-00425,2024-10-31,West,Technology,Keyboard,7,1736.83,0.0,12157.81,8582.86,3574.95,Returning,UPI
+ORD-00275,2024-11-01,South,Office Supplies,Pen Set,4,155.49,0.0,621.96,394.44,227.52,Returning,UPI
+ORD-00972,2024-11-01,North,Office Supplies,Pen Set,1,145.31,0.0,145.31,91.93,53.38,Returning,Card
+ORD-00929,2024-11-01,Central,Office Supplies,Notebook,3,71.18,0.05,202.86,139.01,63.85,New,Card
+ORD-00732,2024-11-01,North,Technology,Laptop,8,61276.84,0.05,465703.98,312738.38,152965.6,New,Net Banking
+ORD-00165,2024-11-01,North,Furniture,Filing Cabinet,8,6191.88,0.0,49535.04,31309.11,18225.93,New,Card
+ORD-00464,2024-11-01,North,Technology,Monitor,1,11810.13,0.1,10629.12,8476.79,2152.33,New,Card
+ORD-01185,2024-11-02,Central,Office Supplies,Paper,3,412.89,0.1,1114.8,940.97,173.83,Returning,Card
+ORD-01059,2024-11-05,North,Technology,Printer,1,11049.86,0.0,11049.86,7090.66,3959.2,New,UPI
+ORD-00777,2024-11-05,Central,Furniture,Bookshelf,5,7496.5,0.1,33734.25,22460.84,11273.41,New,UPI
+ORD-00500,2024-11-06,West,Technology,Laptop,5,63985.88,0.1,287936.46,252911.26,35025.2,Returning,Net Banking
+ORD-00954,2024-11-08,Central,Technology,Keyboard,5,1699.14,0.0,8495.7,6768.32,1727.38,Returning,Card
+ORD-00547,2024-11-09,East,Office Supplies,Paper,4,352.77,0.05,1340.53,1081.13,259.4,Returning,UPI
+ORD-00795,2024-11-10,North,Furniture,Desk,7,12567.98,0.15,74779.48,55876.6,18902.88,New,UPI
+ORD-00994,2024-11-10,West,Furniture,Office Chair,4,8328.0,0.1,29980.8,26587.3,3393.5,Returning,Cash
+ORD-01153,2024-11-10,North,Technology,Printer,4,8165.79,0.0,32663.16,21876.51,10786.65,Returning,UPI
+ORD-00473,2024-11-11,East,Furniture,Office Chair,5,7318.92,0.0,36594.6,25391.52,11203.08,New,Card
+ORD-00238,2024-11-11,West,Technology,Laptop,4,62135.15,0.0,248540.6,153136.83,95403.77,New,UPI
+ORD-00435,2024-11-12,North,Technology,Monitor,7,11932.64,0.1,75175.63,50079.18,25096.45,New,Card
+ORD-00633,2024-11-12,South,Technology,Mouse,1,795.68,0.05,755.9,518.42,237.48,Returning,Net Banking
+ORD-00407,2024-11-12,West,Office Supplies,Pen Set,3,146.77,0.0,440.31,346.17,94.14,New,UPI
+ORD-01100,2024-11-12,West,Furniture,Office Chair,3,8899.29,0.1,24028.08,19274.65,4753.43,Returning,Cash
+ORD-00005,2024-11-12,South,Office Supplies,Paper,7,301.77,0.0,2112.39,1249.88,862.51,Returning,Net Banking
+ORD-00621,2024-11-12,East,Furniture,Bookshelf,1,6546.26,0.1,5891.63,4977.87,913.76,Returning,Card
+ORD-00155,2024-11-13,Central,Furniture,Office Chair,2,9952.43,0.15,16919.13,15948.88,970.25,New,UPI
+ORD-00354,2024-11-13,East,Office Supplies,Paper,3,409.69,0.05,1167.62,792.78,374.84,Returning,UPI
+ORD-00091,2024-11-13,East,Technology,Monitor,2,10609.0,0.15,18035.3,15307.5,2727.8,Returning,Card
+ORD-01039,2024-11-14,North,Furniture,Office Chair,8,8859.56,0.05,67332.66,50735.15,16597.51,Returning,Card
+ORD-00140,2024-11-14,North,Technology,Mouse,2,702.14,0.0,1404.28,1082.78,321.5,Returning,Net Banking
+ORD-00756,2024-11-15,East,Office Supplies,Desk Organizer,6,507.0,0.0,3042.0,2349.21,692.79,New,UPI
+ORD-00082,2024-11-15,East,Technology,Laptop,3,60506.07,0.15,154290.48,129729.89,24560.59,Returning,UPI
+ORD-00121,2024-11-16,South,Office Supplies,Desk Organizer,8,437.58,0.05,3325.61,2712.68,612.93,Returning,Card
+ORD-00004,2024-11-16,Central,Furniture,Filing Cabinet,3,6112.08,0.1,16502.62,11008.28,5494.34,Returning,Net Banking
+ORD-00298,2024-11-16,West,Office Supplies,Stapler,5,203.11,0.05,964.77,701.82,262.95,Returning,Card
+ORD-00800,2024-11-18,Central,Office Supplies,Pen Set,8,144.78,0.0,1158.24,746.11,412.13,New,UPI
+ORD-00285,2024-11-18,East,Technology,Mouse,3,723.21,0.0,2169.63,1400.04,769.59,New,Card
+ORD-00030,2024-11-19,South,Furniture,Filing Cabinet,2,5373.36,0.05,10209.38,6993.33,3216.05,Returning,Net Banking
+ORD-00935,2024-11-19,East,Office Supplies,Stapler,7,191.73,0.0,1342.11,1067.21,274.9,Returning,Card
+ORD-00689,2024-11-20,West,Technology,Monitor,8,13148.8,0.15,89411.84,72875.65,16536.19,New,Card
+ORD-00869,2024-11-21,East,Office Supplies,Paper,5,375.94,0.05,1785.71,1454.08,331.63,Returning,Card
+ORD-00923,2024-11-21,Central,Furniture,Office Chair,7,9111.19,0.0,63778.33,37292.89,26485.44,New,Card
+ORD-00047,2024-11-21,East,Technology,Printer,6,10743.93,0.15,54794.04,42638.62,12155.42,New,UPI
+ORD-00186,2024-11-21,North,Office Supplies,Desk Organizer,5,395.63,0.1,1780.34,1308.62,471.72,New,Card
+ORD-00267,2024-11-22,East,Office Supplies,Paper,1,344.49,0.2,275.59,278.4,-2.81,Returning,Card
+ORD-00219,2024-11-22,East,Office Supplies,Paper,2,334.48,0.0,668.96,474.24,194.72,New,UPI
+ORD-01184,2024-11-23,South,Technology,Mouse,8,820.23,0.05,6233.75,4994.44,1239.31,New,Net Banking
+ORD-01092,2024-11-23,West,Technology,Keyboard,4,1389.4,0.1,5001.84,4102.75,899.09,New,Net Banking
+ORD-00883,2024-11-23,South,Technology,Printer,6,10318.38,0.0,61910.28,38815.02,23095.26,New,Card
+ORD-01057,2024-11-24,North,Furniture,Office Chair,3,9939.22,0.0,29817.66,18268.83,11548.83,Returning,Card
+ORD-00031,2024-11-24,West,Technology,Laptop,5,50947.74,0.15,216527.89,163256.81,53271.08,Returning,UPI
+ORD-00214,2024-11-24,West,Technology,Printer,1,8447.05,0.15,7179.99,6713.17,466.82,New,UPI
+ORD-00020,2024-11-24,East,Technology,Laptop,1,55634.46,0.0,55634.46,38027.18,17607.28,Returning,Net Banking
+ORD-00833,2024-11-26,West,Office Supplies,Paper,8,380.99,0.0,3047.92,2207.59,840.33,New,UPI
+ORD-00506,2024-11-27,East,Office Supplies,Desk Organizer,2,412.35,0.1,742.23,581.04,161.19,Returning,UPI
+ORD-00792,2024-11-27,East,Technology,Monitor,5,10879.68,0.0,54398.4,39215.57,15182.83,Returning,Net Banking
+ORD-00537,2024-11-28,West,Technology,Mouse,8,742.51,0.15,5049.07,3601.03,1448.04,Returning,UPI
+ORD-00222,2024-11-28,East,Technology,Keyboard,6,1620.67,0.2,7779.22,6709.67,1069.55,New,Card
+ORD-00205,2024-11-29,West,Technology,Monitor,7,14123.61,0.15,84035.48,69305.8,14729.68,New,Net Banking
+ORD-00871,2024-11-29,Central,Office Supplies,Desk Organizer,3,450.64,0.15,1149.13,882.94,266.19,Returning,UPI
+ORD-00916,2024-11-30,Central,Office Supplies,Paper,5,297.9,0.0,1489.5,928.33,561.17,Returning,Card
+ORD-00798,2024-11-30,Central,Office Supplies,Stapler,1,246.59,0.1,221.93,187.37,34.56,New,Card
+ORD-00114,2024-12-01,South,Furniture,Bookshelf,7,7799.35,0.1,49135.91,42988.07,6147.84,Returning,UPI
+ORD-00335,2024-12-01,South,Office Supplies,Paper,3,372.16,0.0,1116.48,898.82,217.66,New,Net Banking
+ORD-00905,2024-12-01,South,Furniture,Bookshelf,4,8132.94,0.0,32531.76,19798.01,12733.75,Returning,UPI
+ORD-00647,2024-12-02,North,Technology,Monitor,7,11594.08,0.05,77100.63,55751.39,21349.24,Returning,Net Banking
+ORD-00073,2024-12-03,South,Furniture,Desk,7,15744.39,0.15,93679.12,74943.28,18735.84,Returning,Net Banking
+ORD-00612,2024-12-03,North,Office Supplies,Stapler,3,249.88,0.0,749.64,530.23,219.41,Returning,Card
+ORD-00176,2024-12-03,North,Furniture,Office Chair,6,7793.83,0.1,42086.68,35257.23,6829.45,Returning,Cash
+ORD-00485,2024-12-03,East,Office Supplies,Stapler,1,240.17,0.1,216.15,143.17,72.98,Returning,Net Banking
+ORD-00939,2024-12-03,North,Technology,Mouse,4,814.27,0.05,3094.23,2180.63,913.6,Returning,UPI
+ORD-00231,2024-12-04,Central,Office Supplies,Pen Set,2,137.31,0.05,260.89,192.1,68.79,New,Net Banking
+ORD-01075,2024-12-06,South,Technology,Laptop,2,55661.28,0.05,105756.43,75939.41,29817.02,New,Cash
+ORD-00054,2024-12-06,South,Office Supplies,Paper,3,304.67,0.05,868.31,558.43,309.88,New,Card
+ORD-00710,2024-12-06,South,Office Supplies,Paper,2,351.29,0.0,702.58,533.43,169.15,New,Card
+ORD-00277,2024-12-06,South,Furniture,Bookshelf,4,6870.87,0.05,26109.31,19779.31,6330.0,Returning,Net Banking
+ORD-00474,2024-12-07,East,Furniture,Desk,1,13054.94,0.05,12402.19,8944.28,3457.91,Returning,Card
+ORD-01102,2024-12-08,South,Technology,Laptop,3,50632.68,0.0,151898.04,119205.71,32692.33,Returning,UPI
+ORD-00070,2024-12-08,Central,Technology,Laptop,4,58791.68,0.0,235166.72,183384.66,51782.06,New,Card
+ORD-00367,2024-12-08,Central,Office Supplies,Desk Organizer,7,470.06,0.1,2961.38,2218.57,742.81,New,UPI
+ORD-00124,2024-12-09,West,Office Supplies,Pen Set,2,136.17,0.0,272.34,189.23,83.11,New,UPI
+ORD-00109,2024-12-10,Central,Office Supplies,Notebook,8,90.23,0.2,577.47,440.66,136.81,Returning,Card
+ORD-00290,2024-12-11,Central,Office Supplies,Desk Organizer,7,406.52,0.1,2561.08,2256.54,304.54,New,Net Banking
+ORD-00974,2024-12-12,South,Office Supplies,Stapler,7,213.06,0.1,1342.28,1203.34,138.94,Returning,Cash
+ORD-00944,2024-12-12,East,Furniture,Filing Cabinet,3,6351.52,0.0,19054.56,15458.54,3596.02,Returning,Cash
+ORD-00076,2024-12-13,North,Technology,Laptop,1,62373.54,0.15,53017.51,44244.42,8773.09,Returning,UPI
+ORD-00709,2024-12-13,East,Office Supplies,Paper,1,358.6,0.0,358.6,230.72,127.88,Returning,Net Banking
+ORD-00519,2024-12-13,Central,Technology,Monitor,7,10643.91,0.0,74507.37,52756.34,21751.03,Returning,Cash
+ORD-00622,2024-12-14,North,Furniture,Filing Cabinet,5,6601.53,0.05,31357.27,20371.25,10986.02,Returning,UPI
+ORD-00973,2024-12-14,West,Furniture,Desk,8,12376.5,0.0,99012.0,66538.83,32473.17,Returning,UPI
+ORD-00768,2024-12-15,South,Furniture,Filing Cabinet,7,6292.76,0.0,44049.32,35515.36,8533.96,Returning,Card
+ORD-00785,2024-12-15,West,Office Supplies,Notebook,4,90.93,0.1,327.35,295.98,31.37,New,Card
+ORD-01101,2024-12-16,West,Furniture,Office Chair,2,7604.79,0.05,14449.1,10818.65,3630.45,Returning,Cash
+ORD-00644,2024-12-17,Central,Technology,Monitor,8,12758.12,0.2,81651.97,79220.12,2431.85,Returning,Card
+ORD-00276,2024-12-18,East,Technology,Printer,2,10601.24,0.15,18022.11,12654.22,5367.89,Returning,Card
+ORD-01146,2024-12-18,West,Office Supplies,Desk Organizer,4,451.41,0.0,1805.64,1272.69,532.95,New,Card
+ORD-00282,2024-12-21,West,Technology,Keyboard,5,1756.14,0.0,8780.7,5618.95,3161.75,New,Net Banking
+ORD-01031,2024-12-21,South,Technology,Printer,6,9855.74,0.1,53221.0,41048.56,12172.44,Returning,UPI
+ORD-00729,2024-12-22,Central,Office Supplies,Desk Organizer,4,405.45,0.0,1621.8,1070.03,551.77,Returning,UPI
+ORD-00444,2024-12-22,South,Office Supplies,Pen Set,1,155.22,0.05,147.46,120.9,26.56,New,Cash
+ORD-00651,2024-12-23,West,Technology,Printer,2,9488.73,0.05,18028.59,15556.34,2472.25,New,UPI
+ORD-01116,2024-12-23,South,Furniture,Office Chair,6,7694.59,0.05,43859.16,30315.82,13543.34,Returning,Card
+ORD-00284,2024-12-24,North,Furniture,Bookshelf,4,7661.28,0.1,27580.61,18779.3,8801.31,Returning,Cash
+ORD-00563,2024-12-25,South,Technology,Monitor,2,12182.4,0.05,23146.56,17361.68,5784.88,New,Card
+ORD-00235,2024-12-25,East,Office Supplies,Desk Organizer,4,456.85,0.2,1461.92,1125.74,336.18,New,Card
+ORD-00718,2024-12-25,West,Technology,Monitor,1,12183.44,0.05,11574.27,9485.71,2088.56,New,Card
+ORD-01018,2024-12-26,West,Office Supplies,Notebook,4,74.09,0.0,296.36,237.6,58.76,Returning,Cash
+ORD-01120,2024-12-26,East,Furniture,Filing Cabinet,1,7179.72,0.15,6102.76,4963.93,1138.83,Returning,Card
+ORD-00252,2024-12-26,Central,Technology,Keyboard,1,1464.75,0.1,1318.28,1131.74,186.54,New,Card
+ORD-00203,2024-12-27,South,Office Supplies,Stapler,3,189.87,0.0,569.61,363.22,206.39,New,UPI
+ORD-00185,2024-12-27,East,Office Supplies,Stapler,4,248.84,0.0,995.36,725.1,270.26,New,Card
+ORD-00055,2024-12-29,South,Furniture,Office Chair,8,8120.23,0.1,58465.66,44866.8,13598.86,Returning,Card
+ORD-00183,2024-12-29,East,Technology,Mouse,6,791.11,0.05,4509.33,3333.86,1175.47,Returning,Net Banking
+ORD-01162,2024-12-30,West,Furniture,Desk,8,12947.92,0.05,98404.19,66393.48,32010.71,Returning,UPI
+ORD-00405,2024-12-30,South,Technology,Mouse,8,733.34,0.0,5866.72,4232.05,1634.67,Returning,UPI
+ORD-00453,2024-12-30,South,Office Supplies,Paper,4,306.82,0.0,1227.28,781.84,445.44,New,Card
+ORD-00180,2024-12-31,Central,Technology,Monitor,2,13865.72,0.0,27731.44,22271.05,5460.39,New,Cash
+ORD-00406,2024-12-31,East,Office Supplies,Notebook,5,75.3,0.0,376.5,292.09,84.41,New,UPI
+ORD-00021,2024-12-31,South,Technology,Monitor,3,11160.23,0.05,31806.66,24909.03,6897.63,New,Cash
+ORD-01053,2025-01-01,West,Technology,Keyboard,8,1475.08,0.15,10030.54,8558.15,1472.39,New,Cash
+ORD-01091,2025-01-02,South,Technology,Keyboard,4,1670.05,0.15,5678.17,4255.02,1423.15,New,Cash
+ORD-01008,2025-01-02,West,Office Supplies,Paper,2,409.95,0.15,696.91,517.8,179.11,New,UPI
+ORD-00667,2025-01-02,Central,Office Supplies,Stapler,8,217.04,0.05,1649.5,1205.01,444.49,New,Cash
+ORD-00629,2025-01-03,North,Furniture,Filing Cabinet,3,5979.88,0.1,16145.68,11890.51,4255.17,New,Cash
+ORD-00876,2025-01-03,Central,Office Supplies,Paper,1,345.71,0.1,311.14,216.84,94.3,Returning,UPI
+ORD-01152,2025-01-03,North,Office Supplies,Notebook,7,76.06,0.0,532.42,396.11,136.31,Returning,Cash
+ORD-00556,2025-01-03,East,Furniture,Bookshelf,2,6579.45,0.1,11843.01,9431.18,2411.83,New,Net Banking
+ORD-00159,2025-01-03,Central,Office Supplies,Stapler,3,236.81,0.15,603.87,425.31,178.56,New,UPI
+ORD-00420,2025-01-04,North,Furniture,Office Chair,1,9236.24,0.0,9236.24,7299.72,1936.52,New,UPI
+ORD-00115,2025-01-04,South,Technology,Keyboard,2,1491.73,0.2,2386.77,2001.29,385.48,Returning,UPI
+ORD-00445,2025-01-06,North,Furniture,Filing Cabinet,5,6313.8,0.0,31569.0,22076.26,9492.74,New,Card
+ORD-01051,2025-01-06,North,Technology,Keyboard,7,1497.4,0.0,10481.8,8118.88,2362.92,New,Net Banking
+ORD-00897,2025-01-06,East,Technology,Mouse,1,685.76,0.15,582.9,518.0,64.9,Returning,Card
+ORD-00940,2025-01-06,West,Office Supplies,Notebook,6,74.7,0.0,448.2,301.37,146.83,New,Net Banking
+ORD-01000,2025-01-09,North,Office Supplies,Pen Set,4,170.02,0.0,680.08,480.79,199.29,Returning,Cash
+ORD-00017,2025-01-09,South,Furniture,Filing Cabinet,4,5343.33,0.2,17098.66,12924.89,4173.77,New,UPI
+ORD-00344,2025-01-10,West,Office Supplies,Desk Organizer,4,388.47,0.15,1320.8,1037.25,283.55,New,Card
+ORD-00608,2025-01-10,North,Technology,Mouse,1,595.86,0.0,595.86,429.91,165.95,Returning,UPI
+ORD-00549,2025-01-11,North,Office Supplies,Paper,2,368.17,0.15,625.89,527.27,98.62,New,Card
+ORD-00803,2025-01-11,East,Technology,Monitor,4,13572.53,0.0,54290.12,34966.81,19323.31,New,UPI
+ORD-01165,2025-01-12,North,Furniture,Desk,1,13648.39,0.1,12283.55,10067.1,2216.45,Returning,Card
+ORD-00717,2025-01-12,West,Furniture,Desk,1,14373.76,0.2,11499.01,11679.51,-180.5,Returning,UPI
+ORD-00366,2025-01-13,East,Technology,Monitor,8,11546.95,0.15,78519.26,57071.9,21447.36,New,Card
+ORD-01015,2025-01-14,West,Furniture,Bookshelf,4,6723.96,0.1,24206.26,21802.43,2403.83,Returning,Card
+ORD-00701,2025-01-14,West,Office Supplies,Desk Organizer,7,386.02,0.0,2702.14,1595.35,1106.79,Returning,Card
+ORD-01010,2025-01-14,South,Technology,Mouse,2,817.84,0.1,1472.11,1181.2,290.91,Returning,UPI
+ORD-00296,2025-01-15,North,Technology,Laptop,4,56889.94,0.0,227559.76,164574.48,62985.28,Returning,Cash
+ORD-00449,2025-01-15,South,Technology,Keyboard,2,1618.93,0.0,3237.86,2145.95,1091.91,Returning,UPI
+ORD-00679,2025-01-16,South,Technology,Mouse,1,640.11,0.1,576.1,508.3,67.8,New,Card
+ORD-00893,2025-01-16,West,Furniture,Office Chair,3,9550.15,0.0,28650.45,21060.46,7589.99,Returning,UPI
+ORD-00712,2025-01-16,South,Technology,Printer,1,9807.59,0.0,9807.59,6615.27,3192.32,Returning,Net Banking
+ORD-00578,2025-01-17,South,Office Supplies,Pen Set,3,165.01,0.1,445.53,380.69,64.84,New,Card
+ORD-01074,2025-01-18,West,Furniture,Desk,1,13389.13,0.2,10711.3,10913.77,-202.47,New,UPI
+ORD-01195,2025-01-18,West,Technology,Mouse,3,742.74,0.05,2116.81,1653.09,463.72,New,UPI
+ORD-00997,2025-01-19,North,Furniture,Office Chair,5,7861.98,0.05,37344.4,32089.71,5254.69,New,UPI
+ORD-00011,2025-01-19,North,Furniture,Desk,8,14195.75,0.0,113566.0,75826.98,37739.02,New,UPI
+ORD-00995,2025-01-21,North,Furniture,Office Chair,5,8079.48,0.1,36357.66,31981.35,4376.31,New,Card
+ORD-01147,2025-01-22,East,Technology,Monitor,5,11171.32,0.0,55856.6,39086.59,16770.01,Returning,Card
+ORD-00488,2025-01-22,Central,Furniture,Desk,1,12226.41,0.0,12226.41,8456.28,3770.13,Returning,UPI
+ORD-01164,2025-01-22,East,Office Supplies,Stapler,8,225.49,0.05,1713.72,1072.01,641.71,New,Card
+ORD-00507,2025-01-22,West,Furniture,Bookshelf,2,7697.55,0.0,15395.1,11804.85,3590.25,Returning,UPI
+ORD-00656,2025-01-23,North,Technology,Laptop,3,64557.18,0.0,193671.54,121288.41,72383.13,New,Card
+ORD-00747,2025-01-23,North,Furniture,Desk,7,12587.06,0.05,83703.95,72033.38,11670.57,Returning,Card
+ORD-00351,2025-01-24,North,Office Supplies,Desk Organizer,6,411.43,0.1,2221.72,1718.24,503.48,New,Card
+ORD-00648,2025-01-25,Central,Technology,Laptop,8,56376.75,0.0,451014.0,331507.66,119506.34,New,UPI
+ORD-00561,2025-01-26,Central,Furniture,Office Chair,2,7354.21,0.05,13973.0,11407.06,2565.94,Returning,Card
+ORD-00606,2025-01-26,Central,Technology,Keyboard,3,1582.63,0.05,4510.5,3117.24,1393.26,Returning,UPI
+ORD-00931,2025-01-27,North,Office Supplies,Paper,8,300.74,0.0,2405.92,1607.33,798.59,Returning,UPI
+ORD-01140,2025-01-28,North,Office Supplies,Paper,5,380.44,0.0,1902.2,1309.41,592.79,New,UPI
+ORD-00877,2025-01-29,North,Furniture,Desk,5,15297.76,0.1,68839.92,50942.7,17897.22,New,Cash
+ORD-00539,2025-01-29,East,Technology,Printer,3,10237.37,0.0,30712.11,19441.46,11270.65,New,Card
+ORD-00289,2025-01-30,East,Office Supplies,Stapler,8,194.3,0.0,1554.4,928.58,625.82,Returning,Card
+ORD-00927,2025-01-30,South,Technology,Keyboard,5,1302.05,0.0,6510.25,3787.15,2723.1,Returning,UPI
+ORD-00305,2025-01-31,South,Technology,Laptop,1,56726.57,0.0,56726.57,40367.5,16359.07,New,Cash
+ORD-00917,2025-01-31,East,Technology,Printer,7,9183.14,0.05,61067.88,43258.79,17809.09,Returning,UPI
+ORD-00807,2025-02-01,West,Technology,Laptop,1,47216.52,0.15,40134.04,30914.16,9219.88,Returning,Card
+ORD-00295,2025-02-01,North,Technology,Mouse,3,763.87,0.0,2291.61,1420.3,871.31,Returning,Card
+ORD-00789,2025-02-01,North,Office Supplies,Notebook,2,72.74,0.1,130.93,89.6,41.33,Returning,Card
+ORD-00057,2025-02-02,North,Office Supplies,Stapler,6,259.01,0.05,1476.36,1147.52,328.84,Returning,UPI
+ORD-00029,2025-02-02,East,Technology,Printer,1,11188.32,0.05,10628.9,6830.0,3798.9,Returning,Card
+ORD-00983,2025-02-03,South,Office Supplies,Stapler,5,248.6,0.0,1243.0,733.72,509.28,New,Card
+ORD-00331,2025-02-03,South,Office Supplies,Stapler,3,231.36,0.1,624.67,447.09,177.58,New,Card
+ORD-00229,2025-02-03,North,Office Supplies,Desk Organizer,1,439.63,0.0,439.63,292.14,147.49,New,Net Banking
+ORD-00992,2025-02-04,North,Technology,Keyboard,4,1703.72,0.05,6474.14,4757.48,1716.66,New,Net Banking
+ORD-00879,2025-02-04,South,Furniture,Filing Cabinet,3,5934.81,0.0,17804.43,13141.83,4662.6,New,Card
+ORD-00655,2025-02-07,East,Furniture,Office Chair,2,8347.07,0.1,15024.73,12052.45,2972.28,Returning,Card
+ORD-00762,2025-02-07,West,Furniture,Office Chair,1,7664.75,0.15,6515.04,6196.86,318.18,New,Card
+ORD-00132,2025-02-08,West,Technology,Printer,7,11018.15,0.0,77127.05,55044.07,22082.98,New,UPI
+ORD-00034,2025-02-08,Central,Technology,Printer,3,8634.41,0.0,25903.23,20363.98,5539.25,Returning,UPI
+ORD-00308,2025-02-08,South,Office Supplies,Pen Set,4,159.61,0.2,510.75,379.12,131.63,Returning,Card
+ORD-01084,2025-02-09,East,Office Supplies,Desk Organizer,6,519.92,0.2,2495.62,2078.26,417.36,New,UPI
+ORD-00755,2025-02-09,North,Office Supplies,Desk Organizer,6,398.94,0.05,2273.96,1529.25,744.71,New,UPI
+ORD-00330,2025-02-09,East,Office Supplies,Paper,1,299.38,0.2,239.5,232.25,7.25,Returning,Net Banking
+ORD-00113,2025-02-09,North,Technology,Keyboard,1,1351.03,0.0,1351.03,846.87,504.16,Returning,Card
+ORD-00456,2025-02-09,East,Technology,Monitor,4,12371.12,0.0,49484.48,34078.24,15406.24,New,Net Banking
+ORD-00158,2025-02-10,East,Furniture,Bookshelf,2,6342.04,0.1,11415.67,8150.4,3265.27,New,UPI
+ORD-01129,2025-02-10,South,Office Supplies,Paper,8,352.73,0.1,2539.66,1768.78,770.88,New,Card
+ORD-01003,2025-02-11,South,Office Supplies,Pen Set,5,144.0,0.0,720.0,542.95,177.05,Returning,Net Banking
+ORD-00134,2025-02-12,South,Office Supplies,Stapler,8,253.3,0.0,2026.4,1504.91,521.49,Returning,UPI
+ORD-00706,2025-02-16,North,Office Supplies,Notebook,8,93.51,0.05,710.68,526.84,183.84,Returning,UPI
+ORD-00079,2025-02-16,North,Office Supplies,Notebook,4,94.15,0.0,376.6,277.5,99.1,Returning,Net Banking
+ORD-00126,2025-02-16,East,Office Supplies,Paper,2,392.27,0.0,784.54,522.97,261.57,New,Card
+ORD-01029,2025-02-16,East,Office Supplies,Pen Set,3,129.04,0.0,387.12,243.55,143.57,Returning,Net Banking
+ORD-00131,2025-02-16,North,Technology,Laptop,7,62138.24,0.2,347974.14,343406.5,4567.64,New,UPI
+ORD-01189,2025-02-17,East,Furniture,Office Chair,4,7927.05,0.1,28537.38,19729.29,8808.09,Returning,UPI
+ORD-00980,2025-02-17,East,Furniture,Office Chair,5,7928.79,0.15,33697.36,26931.36,6766.0,New,Cash
+ORD-00437,2025-02-18,West,Furniture,Filing Cabinet,2,5498.17,0.0,10996.34,9014.47,1981.87,New,Cash
+ORD-00116,2025-02-19,West,Technology,Mouse,2,750.43,0.05,1425.82,952.86,472.96,Returning,UPI
+ORD-00570,2025-02-20,West,Furniture,Office Chair,8,8440.74,0.0,67525.92,50442.6,17083.32,Returning,Card
+ORD-00708,2025-02-21,East,Office Supplies,Desk Organizer,7,513.39,0.1,3234.36,2622.15,612.21,New,UPI
+ORD-00922,2025-02-21,East,Furniture,Bookshelf,1,7343.36,0.05,6976.19,4363.77,2612.42,Returning,Net Banking
+ORD-00978,2025-02-21,West,Technology,Laptop,2,52123.38,0.05,99034.42,62214.56,36819.86,New,Card
+ORD-00288,2025-02-21,Central,Technology,Monitor,5,13358.17,0.15,56772.22,49934.37,6837.85,Returning,Card
+ORD-00129,2025-02-23,South,Office Supplies,Paper,5,400.27,0.15,1701.15,1540.94,160.21,New,UPI
+ORD-00535,2025-02-25,North,Technology,Printer,7,8757.8,0.0,61304.6,49876.28,11428.32,New,Card
+ORD-00930,2025-02-25,Central,Office Supplies,Desk Organizer,4,479.04,0.2,1532.93,1146.17,386.76,New,UPI
+ORD-00597,2025-02-26,West,Technology,Keyboard,3,1499.11,0.05,4272.46,3670.88,601.58,Returning,UPI
+ORD-00228,2025-02-26,East,Furniture,Filing Cabinet,7,5934.22,0.05,39462.56,28391.29,11071.27,Returning,Cash
+ORD-00677,2025-02-27,West,Furniture,Bookshelf,7,6785.49,0.05,45123.51,33430.05,11693.46,New,Card
+ORD-00266,2025-02-28,East,Furniture,Desk,1,15446.59,0.15,13129.6,11378.21,1751.39,New,UPI
+ORD-00424,2025-02-28,West,Office Supplies,Desk Organizer,4,455.46,0.1,1639.66,1090.89,548.77,Returning,Cash
+ORD-01161,2025-03-01,West,Office Supplies,Desk Organizer,3,418.86,0.05,1193.75,732.85,460.9,Returning,Cash
+ORD-00242,2025-03-02,Central,Technology,Monitor,5,12900.31,0.2,51601.24,43864.86,7736.38,Returning,Card
+ORD-00260,2025-03-04,East,Technology,Keyboard,2,1460.76,0.2,2337.22,1815.73,521.49,New,UPI
+ORD-00985,2025-03-04,West,Furniture,Office Chair,8,9825.06,0.2,62880.38,60081.9,2798.48,Returning,Cash
+ORD-01156,2025-03-04,North,Office Supplies,Desk Organizer,4,488.6,0.05,1856.68,1533.61,323.07,Returning,Net Banking
+ORD-01118,2025-03-04,West,Office Supplies,Notebook,3,82.06,0.05,233.87,180.52,53.35,Returning,Card
+ORD-00966,2025-03-05,South,Office Supplies,Pen Set,3,170.87,0.0,512.61,305.91,206.7,Returning,UPI
+ORD-00786,2025-03-05,Central,Technology,Printer,3,8893.25,0.1,24011.78,20911.5,3100.28,New,Net Banking
+ORD-00981,2025-03-06,Central,Office Supplies,Stapler,5,251.38,0.0,1256.9,981.69,275.21,New,UPI
+ORD-00698,2025-03-06,West,Furniture,Office Chair,5,9106.98,0.0,45534.9,30047.94,15486.96,Returning,Card
+ORD-00548,2025-03-07,North,Furniture,Filing Cabinet,3,5877.54,0.0,17632.62,12037.69,5594.93,New,UPI
+ORD-00270,2025-03-07,Central,Office Supplies,Paper,8,398.85,0.2,2552.64,2025.52,527.12,Returning,Card
+ORD-00915,2025-03-08,East,Furniture,Bookshelf,6,7814.17,0.0,46885.02,34542.53,12342.49,Returning,UPI
+ORD-00520,2025-03-09,South,Technology,Keyboard,1,1452.01,0.05,1379.41,1014.28,365.13,Returning,Net Banking
+ORD-00688,2025-03-09,North,Office Supplies,Notebook,2,84.09,0.0,168.18,117.45,50.73,New,UPI
+ORD-00455,2025-03-11,South,Technology,Laptop,4,49517.27,0.0,198069.08,143983.07,54086.01,New,Cash
+ORD-00468,2025-03-11,Central,Technology,Monitor,3,10578.11,0.1,28560.9,23949.57,4611.33,Returning,Card
+ORD-00531,2025-03-12,West,Technology,Monitor,7,10513.11,0.05,69912.18,44013.72,25898.46,Returning,Net Banking
+ORD-00665,2025-03-12,East,Office Supplies,Paper,4,334.96,0.1,1205.86,1007.57,198.29,Returning,UPI
+ORD-01188,2025-03-12,East,Technology,Mouse,8,739.5,0.05,5620.2,3695.6,1924.6,Returning,UPI
+ORD-00720,2025-03-13,East,Office Supplies,Notebook,8,77.93,0.05,592.27,483.68,108.59,Returning,Net Banking
+ORD-00394,2025-03-13,Central,Technology,Keyboard,2,1702.52,0.05,3234.79,2256.07,978.72,Returning,UPI
+ORD-01048,2025-03-14,North,Office Supplies,Desk Organizer,5,394.22,0.2,1576.88,1565.51,11.37,Returning,Card
+ORD-00967,2025-03-15,South,Technology,Laptop,5,51947.43,0.0,259737.15,194481.96,65255.19,Returning,Card
+ORD-00494,2025-03-16,West,Furniture,Desk,3,14079.65,0.1,38015.06,34608.68,3406.38,New,UPI
+ORD-00137,2025-03-16,South,Technology,Printer,5,10614.16,0.0,53070.8,35815.16,17255.64,New,UPI
+ORD-00625,2025-03-17,West,Office Supplies,Pen Set,3,176.31,0.0,528.93,332.13,196.8,Returning,Card
+ORD-00490,2025-03-18,West,Office Supplies,Paper,1,412.8,0.05,392.16,319.37,72.79,Returning,UPI
+ORD-00850,2025-03-18,East,Furniture,Bookshelf,7,7737.05,0.0,54159.35,34645.86,19513.49,Returning,Card
+ORD-01181,2025-03-19,North,Office Supplies,Pen Set,3,167.15,0.1,451.31,354.94,96.37,New,UPI
+ORD-00193,2025-03-19,West,Technology,Mouse,7,741.07,0.15,4409.37,4230.09,179.28,Returning,Card
+ORD-00896,2025-03-22,South,Furniture,Desk,3,12697.01,0.15,32377.38,30968.0,1409.38,Returning,UPI
+ORD-00956,2025-03-22,West,Technology,Monitor,4,10215.3,0.1,36775.08,27401.22,9373.86,Returning,Card
+ORD-00269,2025-03-23,North,Office Supplies,Desk Organizer,7,455.69,0.1,2870.85,2057.67,813.18,New,Net Banking
+ORD-00767,2025-03-23,Central,Office Supplies,Desk Organizer,8,490.47,0.05,3727.57,2924.43,803.14,Returning,Net Banking
+ORD-00953,2025-03-24,West,Furniture,Filing Cabinet,4,6940.03,0.15,23596.1,21342.73,2253.37,Returning,Card
+ORD-00672,2025-03-24,North,Technology,Keyboard,7,1606.0,0.0,11242.0,8439.79,2802.21,New,Card
+ORD-01135,2025-03-24,West,Office Supplies,Pen Set,2,149.73,0.1,269.51,201.11,68.4,New,Card
+ORD-00323,2025-03-24,South,Office Supplies,Stapler,8,193.65,0.0,1549.2,985.79,563.41,Returning,Card
+ORD-00601,2025-03-25,South,Furniture,Filing Cabinet,3,5316.65,0.1,14354.95,12410.86,1944.09,New,UPI
+ORD-00900,2025-03-25,South,Technology,Keyboard,3,1540.73,0.0,4622.19,3209.72,1412.47,New,UPI
+ORD-00702,2025-03-25,South,Furniture,Filing Cabinet,8,6500.95,0.0,52007.6,38227.81,13779.79,Returning,Card
+ORD-00987,2025-03-26,Central,Technology,Monitor,2,12097.37,0.0,24194.74,19561.38,4633.36,Returning,UPI
+ORD-01200,2025-03-28,East,Office Supplies,Stapler,8,222.19,0.0,1777.52,1178.53,598.99,Returning,Card
+ORD-00675,2025-03-29,West,Technology,Mouse,8,779.68,0.0,6237.44,4735.55,1501.89,New,Card
+ORD-00343,2025-03-29,South,Office Supplies,Pen Set,1,136.83,0.0,136.83,99.2,37.63,Returning,Net Banking
+ORD-00825,2025-03-31,North,Furniture,Office Chair,4,8955.61,0.0,35822.44,26411.35,9411.09,Returning,Net Banking
+ORD-00996,2025-04-01,Central,Office Supplies,Stapler,4,198.37,0.0,793.48,538.86,254.62,New,Cash
+ORD-00240,2025-04-02,East,Technology,Keyboard,3,1765.67,0.0,5297.01,3313.16,1983.85,New,Card
+ORD-00245,2025-04-03,North,Office Supplies,Desk Organizer,6,469.55,0.0,2817.3,2105.5,711.8,Returning,Card
+ORD-00599,2025-04-03,Central,Furniture,Bookshelf,7,6911.68,0.15,41124.5,31434.25,9690.25,Returning,UPI
+ORD-00880,2025-04-04,West,Furniture,Bookshelf,4,8158.32,0.0,32633.28,25850.1,6783.18,Returning,Card
+ORD-01171,2025-04-04,Central,Technology,Keyboard,8,1361.47,0.0,10891.76,6767.0,4124.76,Returning,Card
+ORD-00085,2025-04-04,Central,Technology,Keyboard,5,1371.77,0.1,6172.97,4330.56,1842.41,New,Card
+ORD-01172,2025-04-05,East,Office Supplies,Paper,1,356.94,0.15,303.4,277.08,26.32,New,UPI
+ORD-00192,2025-04-05,North,Furniture,Office Chair,6,9420.81,0.2,45219.89,33086.52,12133.37,Returning,Net Banking
+ORD-01111,2025-04-06,Central,Furniture,Desk,6,16348.17,0.0,98089.02,65145.23,32943.79,New,UPI
+ORD-00040,2025-04-06,West,Technology,Monitor,4,13688.9,0.0,54755.6,34413.96,20341.64,New,Card
+ORD-00658,2025-04-07,Central,Office Supplies,Desk Organizer,8,433.46,0.15,2947.53,2443.03,504.5,New,Net Banking
+ORD-00458,2025-04-07,Central,Furniture,Filing Cabinet,6,6315.25,0.0,37891.5,27800.61,10090.89,Returning,UPI
+ORD-01196,2025-04-07,West,Furniture,Bookshelf,7,7235.99,0.0,50651.93,39234.16,11417.77,New,Card
+ORD-00743,2025-04-08,West,Office Supplies,Stapler,5,220.41,0.0,1102.05,823.95,278.1,Returning,UPI
+ORD-00130,2025-04-08,East,Furniture,Desk,4,13782.01,0.05,52371.64,39279.78,13091.86,Returning,UPI
+ORD-00475,2025-04-08,West,Technology,Keyboard,8,1310.19,0.05,9957.44,6600.94,3356.5,New,Net Banking
+ORD-00958,2025-04-08,West,Technology,Keyboard,5,1652.85,0.0,8264.25,5794.72,2469.53,New,UPI
+ORD-00341,2025-04-08,East,Technology,Laptop,5,53172.53,0.0,265862.65,166077.3,99785.35,New,UPI
+ORD-00099,2025-04-09,North,Office Supplies,Desk Organizer,2,470.75,0.15,800.27,630.68,169.59,Returning,Card
+ORD-00920,2025-04-09,Central,Technology,Printer,1,10406.74,0.0,10406.74,7290.41,3116.33,Returning,UPI
+ORD-00673,2025-04-09,Central,Furniture,Office Chair,7,9423.98,0.0,65967.86,48120.35,17847.51,Returning,UPI
+ORD-00782,2025-04-10,West,Furniture,Bookshelf,1,6469.68,0.1,5822.71,4862.8,959.91,New,Card
+ORD-01128,2025-04-10,Central,Office Supplies,Notebook,3,92.51,0.1,249.78,227.24,22.54,New,Net Banking
+ORD-00616,2025-04-11,East,Office Supplies,Paper,3,349.33,0.0,1047.99,617.36,430.63,New,UPI
+ORD-01068,2025-04-12,West,Office Supplies,Paper,4,345.89,0.0,1383.56,1049.91,333.65,New,UPI
+ORD-00600,2025-04-14,Central,Furniture,Desk,1,14466.94,0.1,13020.25,10624.97,2395.28,Returning,Net Banking
+ORD-00569,2025-04-14,Central,Furniture,Office Chair,8,7986.39,0.1,57502.01,47211.14,10290.87,New,UPI
+ORD-00026,2025-04-15,West,Office Supplies,Pen Set,1,138.21,0.0,138.21,90.7,47.51,New,UPI
+ORD-01130,2025-04-18,South,Office Supplies,Stapler,2,202.7,0.0,405.4,299.73,105.67,Returning,Net Banking
+ORD-00984,2025-04-18,West,Technology,Mouse,2,802.79,0.15,1364.74,1300.53,64.21,Returning,Card
+ORD-00934,2025-04-18,East,Furniture,Filing Cabinet,4,7312.22,0.2,23399.1,20562.8,2836.3,Returning,Cash
+ORD-00244,2025-04-19,Central,Technology,Laptop,2,59921.47,0.0,119842.94,89408.02,30434.92,Returning,Net Banking
+ORD-00824,2025-04-19,East,Office Supplies,Pen Set,1,146.57,0.0,146.57,104.29,42.28,New,Net Banking
+ORD-00771,2025-04-20,East,Technology,Monitor,3,13667.87,0.0,41003.61,28336.65,12666.96,Returning,Card
+ORD-00502,2025-04-20,West,Furniture,Bookshelf,6,6510.82,0.05,37111.67,28840.54,8271.13,Returning,Net Banking
+ORD-01089,2025-04-20,West,Furniture,Office Chair,1,7982.12,0.1,7183.91,5393.13,1790.78,Returning,Cash
+ORD-00652,2025-04-21,Central,Furniture,Office Chair,1,9784.79,0.15,8317.07,6011.41,2305.66,Returning,Net Banking
+ORD-00986,2025-04-21,Central,Office Supplies,Pen Set,4,155.28,0.2,496.9,374.25,122.65,Returning,UPI
+ORD-00123,2025-04-22,South,Technology,Keyboard,1,1748.24,0.0,1748.24,1096.92,651.32,Returning,Cash
+ORD-00003,2025-04-22,East,Office Supplies,Desk Organizer,6,433.95,0.0,2603.7,1535.73,1067.97,Returning,Cash
+ORD-00842,2025-04-24,South,Office Supplies,Desk Organizer,6,493.44,0.1,2664.58,2190.83,473.75,Returning,Net Banking
+ORD-00730,2025-04-25,North,Technology,Printer,5,10954.77,0.0,54773.85,31937.71,22836.14,New,Net Banking
+ORD-00316,2025-04-26,South,Furniture,Filing Cabinet,1,6380.86,0.0,6380.86,4135.0,2245.86,Returning,UPI
+ORD-00255,2025-04-27,Central,Technology,Keyboard,8,1738.85,0.05,13215.26,10212.7,3002.56,Returning,UPI
+ORD-00372,2025-04-28,South,Furniture,Desk,5,15065.84,0.05,71562.74,60767.1,10795.64,Returning,UPI
+ORD-00156,2025-04-28,North,Technology,Monitor,2,10482.37,0.2,16771.79,12532.17,4239.62,New,Net Banking
+ORD-00446,2025-04-28,North,Furniture,Desk,7,12237.45,0.0,85662.15,53608.44,32053.71,Returning,UPI
+ORD-00479,2025-04-29,South,Office Supplies,Stapler,1,196.72,0.0,196.72,137.39,59.33,Returning,Card
+ORD-00237,2025-04-29,North,Furniture,Desk,3,13311.32,0.0,39933.96,26660.36,13273.6,Returning,Card
+ORD-00162,2025-04-29,North,Furniture,Bookshelf,4,6463.67,0.05,24561.95,19605.54,4956.41,New,Net Banking
+ORD-00819,2025-04-30,South,Office Supplies,Notebook,1,83.76,0.1,75.38,55.25,20.13,New,UPI
+ORD-00822,2025-04-30,South,Furniture,Office Chair,8,7348.34,0.05,55847.38,46933.48,8913.9,Returning,UPI
+ORD-00108,2025-04-30,North,Technology,Keyboard,7,1416.59,0.2,7932.9,5975.74,1957.16,Returning,Net Banking
+ORD-00311,2025-05-01,East,Furniture,Desk,6,14617.24,0.0,87703.44,65544.97,22158.47,New,Card
+ORD-01049,2025-05-02,East,Office Supplies,Paper,6,373.54,0.15,1905.05,1651.3,253.75,Returning,Card
+ORD-00122,2025-05-02,West,Technology,Keyboard,5,1339.92,0.0,6699.6,4893.64,1805.96,Returning,Cash
+ORD-00859,2025-05-03,North,Furniture,Office Chair,1,9296.58,0.15,7902.09,7459.4,442.69,New,UPI
+ORD-00080,2025-05-03,Central,Office Supplies,Paper,8,319.71,0.0,2557.68,1886.18,671.5,New,Net Banking
+ORD-00641,2025-05-04,South,Office Supplies,Pen Set,2,146.52,0.0,293.04,208.84,84.2,New,UPI
+ORD-01132,2025-05-04,North,Technology,Keyboard,8,1321.07,0.0,10568.56,8209.58,2358.98,Returning,Card
+ORD-00736,2025-05-04,East,Office Supplies,Notebook,5,88.13,0.0,440.65,269.52,171.13,Returning,UPI
+ORD-00283,2025-05-04,East,Technology,Monitor,5,14123.86,0.0,70619.3,50390.87,20228.43,Returning,UPI
+ORD-00312,2025-05-05,West,Office Supplies,Paper,8,351.99,0.0,2815.92,1691.28,1124.64,New,UPI
+ORD-01071,2025-05-07,South,Technology,Printer,3,10914.01,0.0,32742.03,25784.99,6957.04,Returning,UPI
+ORD-00416,2025-05-09,Central,Office Supplies,Desk Organizer,8,506.11,0.1,3643.99,3127.49,516.5,Returning,Card
+ORD-00257,2025-05-09,East,Technology,Monitor,5,11657.65,0.1,52459.43,46568.19,5891.24,Returning,Cash
+ORD-00049,2025-05-09,North,Furniture,Filing Cabinet,4,5539.57,0.0,22158.28,17915.85,4242.43,Returning,UPI
+ORD-00711,2025-05-10,North,Technology,Keyboard,7,1679.55,0.15,9993.32,6948.59,3044.73,New,UPI
+ORD-00550,2025-05-11,North,Furniture,Office Chair,3,8478.26,0.05,24163.04,16384.06,7778.98,Returning,UPI
+ORD-00827,2025-05-11,East,Furniture,Bookshelf,7,6388.99,0.05,42486.78,27636.29,14850.49,Returning,Card
+ORD-00098,2025-05-13,North,Technology,Printer,6,10504.34,0.05,59874.74,44670.15,15204.59,Returning,Cash
+ORD-00060,2025-05-13,North,Office Supplies,Notebook,3,76.62,0.0,229.86,176.25,53.61,Returning,UPI
+ORD-00191,2025-05-14,North,Furniture,Filing Cabinet,7,6043.06,0.05,40186.35,30560.4,9625.95,Returning,UPI
+ORD-00813,2025-05-14,North,Furniture,Filing Cabinet,1,7095.8,0.1,6386.22,4892.56,1493.66,New,UPI
+ORD-00615,2025-05-15,Central,Technology,Printer,1,10990.19,0.0,10990.19,6567.33,4422.86,New,Cash
+ORD-00788,2025-05-15,West,Office Supplies,Desk Organizer,8,388.55,0.2,2486.72,1837.67,649.05,Returning,Card
+ORD-00636,2025-05-15,Central,Office Supplies,Stapler,4,256.1,0.05,973.18,786.92,186.26,Returning,UPI
+ORD-01062,2025-05-16,Central,Technology,Laptop,8,52280.52,0.0,418244.16,329619.58,88624.58,New,UPI
+ORD-00075,2025-05-16,North,Technology,Keyboard,1,1275.26,0.05,1211.5,976.73,234.77,Returning,Net Banking
+ORD-01149,2025-05-18,West,Office Supplies,Stapler,4,196.79,0.0,787.16,457.75,329.41,Returning,Cash
+ORD-00587,2025-05-18,South,Technology,Printer,2,9552.05,0.0,19104.1,13901.2,5202.9,Returning,Net Banking
+ORD-00941,2025-05-19,South,Office Supplies,Desk Organizer,2,460.94,0.0,921.88,582.09,339.79,Returning,Net Banking
+ORD-01183,2025-05-19,East,Technology,Printer,2,10021.44,0.05,19040.74,12711.28,6329.46,New,UPI
+ORD-00422,2025-05-21,North,Office Supplies,Pen Set,2,176.41,0.0,352.82,212.12,140.7,New,UPI
+ORD-00666,2025-05-22,West,Furniture,Filing Cabinet,8,6143.09,0.1,44230.25,35399.29,8830.96,New,Card
+ORD-00184,2025-05-23,North,Furniture,Desk,8,12914.46,0.05,98149.9,83294.8,14855.1,Returning,UPI
+ORD-00175,2025-05-23,North,Furniture,Bookshelf,4,6115.85,0.1,22017.06,19432.08,2584.98,New,Cash
+ORD-00866,2025-05-24,South,Technology,Mouse,8,705.84,0.05,5364.38,4409.34,955.04,Returning,Card
+ORD-00008,2025-05-24,Central,Technology,Keyboard,4,1447.28,0.15,4920.75,3773.04,1147.71,Returning,UPI
+ORD-00875,2025-05-24,Central,Office Supplies,Pen Set,7,174.75,0.0,1223.25,758.06,465.19,Returning,Card
+ORD-00932,2025-05-25,East,Office Supplies,Pen Set,4,146.18,0.0,584.72,479.15,105.57,Returning,Card
+ORD-00204,2025-05-25,South,Technology,Monitor,8,11725.26,0.0,93802.08,61787.59,32014.49,New,UPI
+ORD-00043,2025-05-26,East,Office Supplies,Paper,1,313.42,0.0,313.42,223.37,90.05,Returning,Card
+ORD-00086,2025-05-26,North,Technology,Laptop,1,62364.12,0.0,62364.12,41570.81,20793.31,New,UPI
+ORD-00982,2025-05-27,Central,Technology,Mouse,3,627.78,0.0,1883.34,1404.72,478.62,Returning,UPI
+ORD-00223,2025-05-28,East,Technology,Mouse,7,712.27,0.1,4487.3,3932.11,555.19,Returning,Net Banking
+ORD-01194,2025-05-28,North,Furniture,Desk,5,16146.64,0.0,80733.2,59016.08,21717.12,New,UPI
+ORD-01064,2025-05-29,Central,Furniture,Bookshelf,4,7161.77,0.0,28647.08,18402.98,10244.1,Returning,UPI
+ORD-00110,2025-05-29,Central,Office Supplies,Stapler,2,238.17,0.05,452.52,328.45,124.07,Returning,UPI
+ORD-01041,2025-05-30,Central,Furniture,Bookshelf,2,7308.88,0.15,12425.1,11749.45,675.65,New,Net Banking
+ORD-00541,2025-06-01,West,Office Supplies,Paper,7,312.08,0.0,2184.56,1485.54,699.02,Returning,UPI
+ORD-01045,2025-06-01,West,Technology,Monitor,1,13693.58,0.1,12324.22,10450.08,1874.14,Returning,Net Banking
+ORD-00906,2025-06-01,South,Technology,Mouse,4,655.25,0.0,2621.0,1656.11,964.89,Returning,Net Banking
+ORD-00892,2025-06-02,Central,Technology,Mouse,2,806.03,0.1,1450.85,980.15,470.7,Returning,UPI
+ORD-01077,2025-06-03,East,Technology,Laptop,3,64636.72,0.0,193910.16,118393.79,75516.37,Returning,Card
+ORD-01197,2025-06-04,North,Technology,Laptop,6,54331.72,0.1,293391.29,193157.78,100233.51,New,Card
+ORD-00430,2025-06-06,Central,Office Supplies,Pen Set,7,165.54,0.1,1042.9,821.81,221.09,New,Net Banking
+ORD-00177,2025-06-07,West,Furniture,Bookshelf,3,7052.41,0.0,21157.23,13410.72,7746.51,New,Net Banking
+ORD-00774,2025-06-07,Central,Furniture,Filing Cabinet,5,5599.58,0.0,27997.9,16254.99,11742.91,Returning,UPI
+ORD-00015,2025-06-07,Central,Furniture,Desk,7,15521.27,0.05,103216.45,75435.11,27781.34,Returning,Net Banking
+ORD-00212,2025-06-07,East,Technology,Mouse,8,634.27,0.1,4566.74,3654.4,912.34,New,Cash
+ORD-00236,2025-06-09,West,Office Supplies,Desk Organizer,1,484.25,0.0,484.25,329.51,154.74,New,Card
+ORD-00395,2025-06-09,East,Office Supplies,Desk Organizer,4,519.99,0.1,1871.96,1463.12,408.84,Returning,Cash
+ORD-00697,2025-06-10,East,Office Supplies,Pen Set,7,163.19,0.0,1142.33,762.95,379.38,Returning,UPI
+ORD-00225,2025-06-10,West,Furniture,Office Chair,2,8175.96,0.1,14716.73,10286.11,4430.62,Returning,Net Banking
+ORD-00727,2025-06-10,West,Furniture,Filing Cabinet,4,5466.57,0.0,21866.28,15317.59,6548.69,Returning,Net Banking
+ORD-00174,2025-06-11,North,Technology,Laptop,1,57308.35,0.0,57308.35,44913.13,12395.22,New,Card
+ORD-01119,2025-06-11,North,Office Supplies,Paper,3,410.32,0.0,1230.96,828.16,402.8,New,UPI
+ORD-00793,2025-06-11,North,Office Supplies,Notebook,2,92.37,0.05,175.5,118.63,56.87,New,Card
+ORD-00461,2025-06-12,South,Office Supplies,Notebook,6,82.45,0.05,469.97,385.26,84.71,New,Cash
+ORD-00681,2025-06-12,North,Office Supplies,Notebook,1,69.67,0.1,62.7,49.38,13.32,Returning,Net Banking
+ORD-00676,2025-06-13,South,Technology,Keyboard,1,1619.54,0.0,1619.54,1286.0,333.54,Returning,Net Banking
+ORD-01137,2025-06-13,East,Furniture,Office Chair,8,9671.43,0.0,77371.44,60843.16,16528.28,New,Card
+ORD-00318,2025-06-14,Central,Office Supplies,Desk Organizer,5,473.62,0.0,2368.1,1430.05,938.05,Returning,UPI
+ORD-00713,2025-06-15,East,Office Supplies,Stapler,5,197.73,0.1,889.78,582.26,307.52,New,Card
+ORD-00760,2025-06-16,North,Office Supplies,Stapler,6,244.79,0.1,1321.87,1079.01,242.86,New,Cash
+ORD-00731,2025-06-16,North,Furniture,Bookshelf,6,6776.36,0.0,40658.16,31936.09,8722.07,New,Card
+ORD-01033,2025-06-17,South,Technology,Monitor,5,12860.48,0.0,64302.4,50135.02,14167.38,Returning,UPI
+ORD-00317,2025-06-17,East,Furniture,Office Chair,6,7584.55,0.15,38681.21,31917.63,6763.58,Returning,Net Banking
+ORD-00737,2025-06-17,South,Technology,Keyboard,3,1615.01,0.0,4845.03,2887.23,1957.8,New,UPI
+ORD-01009,2025-06-19,East,Furniture,Bookshelf,5,6487.1,0.0,32435.5,21781.53,10653.97,Returning,Cash
+ORD-00662,2025-06-20,North,Office Supplies,Desk Organizer,3,520.52,0.0,1561.56,943.63,617.93,New,Cash
+ORD-00886,2025-06-20,Central,Furniture,Filing Cabinet,3,6434.26,0.0,19302.78,14455.1,4847.68,Returning,Card
+ORD-01002,2025-06-21,West,Furniture,Office Chair,3,8055.05,0.0,24165.15,19505.46,4659.69,Returning,UPI
+ORD-00631,2025-06-21,East,Technology,Printer,5,10963.06,0.05,52074.53,36315.88,15758.65,Returning,UPI
+ORD-00557,2025-06-21,West,Office Supplies,Pen Set,4,127.72,0.05,485.34,297.05,188.29,Returning,UPI
+ORD-00013,2025-06-21,South,Technology,Monitor,8,11130.98,0.0,89047.84,71075.81,17972.03,Returning,Card
+ORD-00215,2025-06-21,West,Furniture,Desk,6,13945.07,0.0,83670.42,50620.3,33050.12,Returning,Net Banking
+ORD-00377,2025-06-21,South,Office Supplies,Paper,3,373.61,0.0,1120.83,691.56,429.27,New,Net Banking
+ORD-00739,2025-06-22,West,Technology,Monitor,8,10954.46,0.0,87635.68,60188.93,27446.75,New,UPI
+ORD-00805,2025-06-22,East,Office Supplies,Stapler,1,250.95,0.05,238.4,193.28,45.12,New,Net Banking
+ORD-00757,2025-06-22,South,Furniture,Office Chair,2,8890.38,0.0,17780.76,10463.86,7316.9,New,Card
+ORD-00471,2025-06-22,West,Technology,Laptop,5,55448.81,0.1,249519.64,221259.68,28259.96,Returning,Card
+ORD-00432,2025-06-23,South,Furniture,Desk,3,13932.12,0.1,37616.72,24642.55,12974.17,Returning,UPI
+ORD-00603,2025-06-23,West,Office Supplies,Notebook,5,88.24,0.0,441.2,309.49,131.71,New,Card
+ORD-01036,2025-06-26,East,Furniture,Office Chair,4,9977.82,0.0,39911.28,30399.13,9512.15,New,UPI
+ORD-01139,2025-06-26,West,Office Supplies,Notebook,4,84.51,0.0,338.04,207.89,130.15,Returning,UPI
+ORD-00059,2025-06-26,Central,Office Supplies,Paper,3,344.64,0.05,982.22,630.89,351.33,Returning,Card
+ORD-00878,2025-06-27,South,Office Supplies,Notebook,5,74.83,0.05,355.44,278.96,76.48,New,UPI
+ORD-00062,2025-06-27,West,Furniture,Bookshelf,5,8151.25,0.1,36680.62,26133.95,10546.67,Returning,UPI
+ORD-00512,2025-06-28,East,Furniture,Desk,6,14521.21,0.15,74058.17,55474.76,18583.41,New,UPI
+ORD-00378,2025-06-29,Central,Office Supplies,Paper,4,362.47,0.05,1377.39,1183.55,193.84,New,UPI
+ORD-00391,2025-06-29,East,Furniture,Bookshelf,1,6304.65,0.15,5358.95,4389.63,969.32,New,Card
+ORD-00463,2025-06-30,West,Office Supplies,Stapler,3,237.47,0.15,605.55,444.15,161.4,Returning,UPI
+ORD-00360,2025-06-30,East,Furniture,Desk,2,16364.29,0.1,29455.72,22886.28,6569.44,Returning,UPI
+ORD-00895,2025-07-01,South,Furniture,Office Chair,1,9432.73,0.0,9432.73,6364.23,3068.5,New,UPI
+ORD-01065,2025-07-03,East,Furniture,Office Chair,3,8723.95,0.0,26171.85,20508.81,5663.04,New,Card
+ORD-00493,2025-07-03,East,Technology,Monitor,1,10496.69,0.05,9971.86,8127.58,1844.28,Returning,Card
+ORD-01098,2025-07-05,Central,Technology,Printer,6,8276.24,0.05,47174.57,29876.26,17298.31,Returning,UPI
+ORD-00247,2025-07-06,South,Furniture,Office Chair,1,8359.0,0.05,7941.05,6022.21,1918.84,Returning,Card
+ORD-01073,2025-07-06,Central,Technology,Keyboard,8,1303.41,0.0,10427.28,6852.19,3575.09,Returning,UPI
+ORD-00042,2025-07-07,South,Technology,Mouse,2,771.67,0.15,1311.84,1229.11,82.73,Returning,Cash
+ORD-00234,2025-07-07,North,Technology,Laptop,3,47771.64,0.15,121817.68,91195.42,30622.26,Returning,Card
+ORD-00051,2025-07-08,Central,Furniture,Office Chair,4,8348.27,0.05,31723.43,20868.58,10854.85,Returning,Net Banking
+ORD-00014,2025-07-09,South,Office Supplies,Paper,1,325.38,0.0,325.38,200.86,124.52,Returning,UPI
+ORD-01134,2025-07-10,Central,Furniture,Bookshelf,3,6675.79,0.05,19026.0,13924.81,5101.19,Returning,Net Banking
+ORD-00742,2025-07-10,Central,Technology,Laptop,3,59261.46,0.05,168895.16,117669.17,51225.99,Returning,Cash
+ORD-00207,2025-07-11,South,Office Supplies,Paper,1,412.34,0.1,371.11,248.39,122.72,New,Net Banking
+ORD-00714,2025-07-11,West,Furniture,Desk,7,13503.28,0.05,89796.81,65212.4,24584.41,New,Card
+ORD-00128,2025-07-12,South,Furniture,Office Chair,8,9365.65,0.15,63686.42,52410.45,11275.97,Returning,Net Banking
+ORD-00489,2025-07-12,West,Office Supplies,Stapler,8,207.56,0.1,1494.43,1236.41,258.02,Returning,Net Banking
+ORD-00423,2025-07-13,West,Office Supplies,Desk Organizer,5,432.54,0.1,1946.43,1581.7,364.73,Returning,Card
+ORD-00657,2025-07-13,Central,Furniture,Desk,2,13883.94,0.1,24991.09,17982.7,7008.39,New,UPI
+ORD-00089,2025-07-14,Central,Technology,Monitor,4,11482.79,0.2,36744.93,32999.09,3745.84,New,Cash
+ORD-01148,2025-07-15,North,Furniture,Office Chair,1,9590.33,0.1,8631.3,6520.82,2110.48,New,Net Banking
+ORD-00320,2025-07-15,East,Furniture,Filing Cabinet,7,6237.53,0.1,39296.44,27525.89,11770.55,Returning,UPI
+ORD-01061,2025-07-16,Central,Furniture,Desk,6,15592.14,0.1,84197.56,72038.12,12159.44,Returning,Net Banking
+ORD-00911,2025-07-16,Central,Technology,Mouse,8,632.31,0.05,4805.56,4061.68,743.88,Returning,Net Banking
+ORD-00645,2025-07-16,South,Furniture,Office Chair,4,9070.78,0.05,34468.96,27415.58,7053.38,Returning,UPI
+ORD-01058,2025-07-17,South,Office Supplies,Desk Organizer,6,477.84,0.0,2867.04,1798.36,1068.68,Returning,Net Banking
+ORD-00370,2025-07-17,East,Technology,Monitor,3,13735.12,0.0,41205.36,32356.07,8849.29,New,Card
+ORD-00864,2025-07-17,West,Furniture,Bookshelf,2,7016.79,0.0,14033.58,11485.53,2548.05,New,Cash
+ORD-00173,2025-07-17,North,Technology,Laptop,7,56804.76,0.0,397633.32,260818.33,136814.99,Returning,UPI
+ORD-00002,2025-07-18,East,Office Supplies,Stapler,7,227.16,0.1,1431.11,1292.38,138.73,Returning,UPI
+ORD-00734,2025-07-19,North,Office Supplies,Pen Set,4,154.87,0.0,619.48,484.89,134.59,Returning,Card
+ORD-00815,2025-07-21,North,Furniture,Desk,2,14355.9,0.1,25840.62,17737.08,8103.54,Returning,UPI
+ORD-00836,2025-07-21,East,Technology,Monitor,4,11603.87,0.05,44094.71,27404.67,16690.04,Returning,Card
+ORD-00402,2025-07-21,South,Technology,Laptop,3,58657.26,0.0,175971.78,128038.1,47933.68,Returning,Card
+ORD-00602,2025-07-22,Central,Furniture,Desk,6,12693.5,0.1,68544.9,57943.93,10600.97,Returning,UPI
+ORD-00210,2025-07-22,East,Technology,Monitor,6,11854.26,0.0,71125.56,49833.63,21291.93,New,UPI
+ORD-00050,2025-07-22,South,Furniture,Desk,8,13069.71,0.0,104557.68,63628.45,40929.23,Returning,UPI
+ORD-00598,2025-07-23,West,Furniture,Office Chair,8,7714.37,0.05,58629.21,41966.68,16662.53,New,Cash
+ORD-00107,2025-07-23,West,Technology,Mouse,5,806.54,0.05,3831.06,2723.43,1107.63,New,Cash
+ORD-00766,2025-07-23,West,Technology,Monitor,5,13657.2,0.15,58043.1,54041.04,4002.06,Returning,UPI
+ORD-00112,2025-07-23,South,Technology,Printer,7,11133.93,0.0,77937.51,54850.97,23086.54,Returning,Cash
+ORD-00025,2025-07-24,North,Technology,Monitor,8,11999.65,0.1,86397.48,78364.04,8033.44,Returning,UPI
+ORD-00806,2025-07-24,South,Office Supplies,Pen Set,1,128.67,0.1,115.8,80.99,34.81,New,Card
+ORD-00278,2025-07-25,South,Office Supplies,Paper,1,389.97,0.15,331.47,240.55,90.92,Returning,UPI
+ORD-00690,2025-07-25,West,Furniture,Desk,7,15602.09,0.15,92832.44,69708.66,23123.78,Returning,UPI
+ORD-00476,2025-07-26,West,Furniture,Bookshelf,2,6524.91,0.0,13049.82,8834.69,4215.13,Returning,Card
+ORD-00613,2025-07-26,North,Furniture,Office Chair,6,7568.36,0.1,40869.14,35932.39,4936.75,Returning,UPI
+ORD-00918,2025-07-26,Central,Furniture,Bookshelf,3,7111.69,0.15,18134.81,15191.22,2943.59,Returning,UPI
+ORD-00160,2025-07-26,Central,Office Supplies,Stapler,6,208.42,0.05,1187.99,812.29,375.7,Returning,Card
+ORD-00016,2025-07-27,West,Office Supplies,Desk Organizer,3,410.0,0.05,1168.5,743.48,425.02,Returning,Cash
+ORD-00955,2025-07-27,Central,Office Supplies,Paper,1,300.73,0.0,300.73,215.23,85.5,Returning,UPI
+ORD-00725,2025-07-27,South,Furniture,Office Chair,4,7574.06,0.0,30296.24,24799.95,5496.29,Returning,UPI
+ORD-00106,2025-07-28,North,Office Supplies,Notebook,4,92.71,0.15,315.21,225.55,89.66,New,Net Banking
+ORD-00249,2025-07-28,North,Office Supplies,Paper,6,307.94,0.05,1755.26,1169.96,585.3,Returning,Card
+ORD-00990,2025-07-28,West,Technology,Monitor,5,10973.34,0.0,54866.7,44298.16,10568.54,Returning,UPI
+ORD-00213,2025-07-29,North,Technology,Monitor,5,13055.32,0.0,65276.6,47226.67,18049.93,New,Card
+ORD-00639,2025-08-01,South,Office Supplies,Stapler,1,200.85,0.05,190.81,161.33,29.48,Returning,Cash
+ORD-00559,2025-08-01,East,Office Supplies,Notebook,3,87.79,0.0,263.37,196.02,67.35,New,UPI
+ORD-01133,2025-08-02,Central,Office Supplies,Notebook,5,71.47,0.0,357.35,226.35,131.0,Returning,UPI
+ORD-00261,2025-08-02,East,Furniture,Office Chair,4,9030.69,0.2,28898.21,23423.91,5474.3,New,UPI
+ORD-00071,2025-08-03,North,Furniture,Office Chair,5,9149.69,0.1,41173.61,37426.35,3747.26,Returning,UPI
+ORD-00135,2025-08-03,West,Technology,Monitor,8,11247.81,0.05,85483.36,61530.36,23953.0,Returning,Net Banking
+ORD-00692,2025-08-03,South,Office Supplies,Desk Organizer,5,492.03,0.15,2091.13,1907.9,183.23,Returning,Card
+ORD-00745,2025-08-03,North,Technology,Printer,5,10618.68,0.1,47784.06,33322.53,14461.53,Returning,UPI
+ORD-00105,2025-08-04,West,Furniture,Desk,1,14369.86,0.2,11495.89,11640.88,-144.99,Returning,UPI
+ORD-00484,2025-08-04,South,Technology,Laptop,7,62590.42,0.1,394319.65,272671.96,121647.69,Returning,UPI
+ORD-00716,2025-08-06,West,Technology,Laptop,8,51117.86,0.1,368048.59,265303.54,102745.05,Returning,Net Banking
+ORD-01012,2025-08-06,South,Technology,Monitor,5,13877.27,0.0,69386.35,47125.54,22260.81,Returning,Net Banking
+ORD-00860,2025-08-07,Central,Technology,Mouse,1,817.3,0.0,817.3,537.94,279.36,Returning,UPI
+ORD-00591,2025-08-07,North,Furniture,Filing Cabinet,4,5929.03,0.05,22530.31,13900.67,8629.64,Returning,UPI
+ORD-00686,2025-08-07,South,Office Supplies,Desk Organizer,2,489.36,0.1,880.85,752.7,128.15,Returning,Card
+ORD-00852,2025-08-08,South,Office Supplies,Desk Organizer,8,475.94,0.05,3617.14,2258.2,1358.94,New,UPI
+ORD-01087,2025-08-08,East,Furniture,Bookshelf,6,7928.73,0.1,42815.14,33818.78,8996.36,Returning,Net Banking
+ORD-00596,2025-08-08,Central,Technology,Laptop,2,56060.12,0.1,100908.22,74649.34,26258.88,New,Card
+ORD-01199,2025-08-09,West,Office Supplies,Notebook,3,81.94,0.1,221.24,150.66,70.58,New,Cash
+ORD-00551,2025-08-09,North,Technology,Mouse,7,654.89,0.1,4125.81,3109.97,1015.84,Returning,UPI
+ORD-00654,2025-08-10,South,Technology,Monitor,5,10877.97,0.05,51670.36,33017.46,18652.9,Returning,Net Banking
+ORD-00092,2025-08-10,Central,Office Supplies,Pen Set,4,173.67,0.0,694.68,457.81,236.87,Returning,Card
+ORD-00428,2025-08-10,North,Technology,Laptop,3,49607.67,0.1,133940.71,108804.58,25136.13,Returning,Net Banking
+ORD-00103,2025-08-10,North,Furniture,Filing Cabinet,2,5555.67,0.0,11111.34,7362.31,3749.03,Returning,UPI
+ORD-00472,2025-08-10,East,Furniture,Bookshelf,2,5997.05,0.05,11394.4,9420.56,1973.84,Returning,Net Banking
+ORD-00291,2025-08-12,East,Furniture,Bookshelf,6,7137.45,0.0,42824.7,26228.12,16596.58,New,Card
+ORD-00227,2025-08-13,Central,Technology,Laptop,6,47533.63,0.0,285201.78,215349.82,69851.96,Returning,Card
+ORD-01001,2025-08-13,East,Technology,Mouse,2,767.95,0.1,1382.31,1148.55,233.76,New,Net Banking
+ORD-00837,2025-08-13,East,Office Supplies,Pen Set,5,149.18,0.0,745.9,473.16,272.74,New,UPI
+ORD-00336,2025-08-13,East,Office Supplies,Pen Set,1,158.81,0.0,158.81,117.77,41.04,New,UPI
+ORD-00885,2025-08-16,East,Technology,Laptop,2,50321.37,0.0,100642.74,73006.62,27636.12,New,Card
+ORD-00166,2025-08-17,West,Office Supplies,Notebook,5,68.85,0.05,327.04,212.41,114.63,Returning,UPI
+ORD-00514,2025-08-19,North,Furniture,Desk,6,15791.16,0.2,75797.57,69811.19,5986.38,Returning,Card
+ORD-00741,2025-08-19,South,Office Supplies,Pen Set,6,145.24,0.0,871.44,593.8,277.64,Returning,UPI
+ORD-00849,2025-08-21,Central,Furniture,Desk,2,14562.92,0.0,29125.84,17563.33,11562.51,Returning,UPI
+ORD-00867,2025-08-21,Central,Technology,Mouse,4,672.49,0.0,2689.96,1566.79,1123.17,New,Card
+ORD-01025,2025-08-22,West,Furniture,Office Chair,5,8328.33,0.05,39559.57,25208.6,14350.97,Returning,Cash
+ORD-00149,2025-08-22,South,Office Supplies,Stapler,4,258.15,0.15,877.71,673.58,204.13,New,Card
+ORD-00028,2025-08-23,North,Furniture,Bookshelf,2,6281.99,0.1,11307.58,7808.6,3498.98,Returning,Cash
+ORD-00524,2025-08-25,West,Office Supplies,Notebook,4,82.73,0.1,297.83,246.05,51.78,New,Card
+ORD-00794,2025-08-25,South,Office Supplies,Desk Organizer,8,510.73,0.0,4085.84,3193.37,892.47,New,UPI
+ORD-00433,2025-08-25,Central,Office Supplies,Desk Organizer,6,479.42,0.1,2588.87,2330.51,258.36,Returning,Net Banking
+ORD-00605,2025-08-26,Central,Technology,Printer,2,8763.15,0.05,16649.98,13843.7,2806.28,New,UPI
+ORD-01040,2025-08-26,North,Office Supplies,Stapler,4,226.21,0.05,859.6,689.14,170.46,Returning,Net Banking
+ORD-00302,2025-08-26,East,Office Supplies,Desk Organizer,1,444.04,0.05,421.84,291.4,130.44,New,UPI
+ORD-00553,2025-08-27,South,Technology,Laptop,2,60891.36,0.0,121782.72,72726.32,49056.4,Returning,Card
+ORD-00038,2025-08-27,East,Furniture,Filing Cabinet,5,6107.1,0.1,27481.95,24565.55,2916.4,Returning,UPI
+ORD-00334,2025-08-28,North,Technology,Laptop,2,64050.65,0.0,128101.3,103794.21,24307.09,Returning,Card
+ORD-00482,2025-08-28,South,Furniture,Filing Cabinet,6,6700.71,0.0,40204.26,27654.3,12549.96,New,Card
+ORD-00388,2025-08-29,West,Office Supplies,Paper,8,363.0,0.05,2758.8,2248.81,509.99,Returning,UPI
+ORD-00545,2025-08-29,South,Office Supplies,Desk Organizer,1,495.37,0.1,445.83,405.84,39.99,New,Card
+ORD-00084,2025-08-30,North,Office Supplies,Notebook,7,91.5,0.05,608.48,444.67,163.81,Returning,UPI
+ORD-00101,2025-08-30,North,Office Supplies,Pen Set,7,141.58,0.0,991.06,782.78,208.28,Returning,Card
+ORD-00090,2025-08-30,East,Furniture,Filing Cabinet,5,7256.43,0.0,36282.15,24505.18,11776.97,Returning,UPI
+ORD-00582,2025-08-31,West,Furniture,Office Chair,6,7670.29,0.0,46021.74,32064.54,13957.2,New,UPI
+ORD-00611,2025-08-31,East,Technology,Monitor,2,10216.96,0.05,19412.22,14442.6,4969.62,Returning,UPI
+ORD-01097,2025-09-01,East,Furniture,Office Chair,4,9020.35,0.1,32473.26,28545.33,3927.93,Returning,Cash
+ORD-00816,2025-09-02,West,Office Supplies,Notebook,1,90.15,0.1,81.14,70.47,10.67,Returning,Card
+ORD-01080,2025-09-02,West,Technology,Keyboard,1,1517.4,0.0,1517.4,1010.65,506.75,New,UPI
+ORD-01016,2025-09-03,South,Furniture,Desk,2,12190.69,0.15,20724.17,17499.87,3224.3,Returning,Net Banking
+ORD-00868,2025-09-03,South,Technology,Monitor,7,10377.29,0.1,65376.93,52037.53,13339.4,New,UPI
+ORD-00589,2025-09-03,North,Technology,Mouse,5,642.21,0.1,2889.95,2014.2,875.75,Returning,Card
+ORD-01086,2025-09-04,West,Office Supplies,Pen Set,7,127.92,0.1,805.9,555.92,249.98,Returning,Card
+ORD-01125,2025-09-05,North,Technology,Keyboard,8,1472.15,0.15,10010.62,8137.86,1872.76,Returning,Card
+ORD-00963,2025-09-05,West,Technology,Laptop,5,58716.8,0.2,234867.2,202387.19,32480.01,Returning,UPI
+ORD-00513,2025-09-05,Central,Technology,Monitor,3,13676.54,0.15,34875.18,24876.77,9998.41,Returning,Card
+ORD-00019,2025-09-05,North,Office Supplies,Paper,2,332.39,0.0,664.78,452.04,212.74,New,Net Banking
+ORD-00459,2025-09-05,Central,Furniture,Bookshelf,3,7906.19,0.0,23718.57,18433.44,5285.13,Returning,UPI
+ORD-01024,2025-09-06,South,Office Supplies,Paper,8,340.4,0.05,2587.04,2068.02,519.02,Returning,UPI
+ORD-00093,2025-09-06,North,Furniture,Desk,6,14461.32,0.0,86767.92,57525.0,29242.92,New,UPI
+ORD-01126,2025-09-07,North,Furniture,Desk,3,12412.51,0.0,37237.53,24858.31,12379.22,Returning,UPI
+ORD-00590,2025-09-07,East,Furniture,Desk,8,16147.97,0.15,109806.2,102182.7,7623.5,Returning,Card
+ORD-01093,2025-09-07,South,Office Supplies,Pen Set,7,143.87,0.1,906.38,719.34,187.04,Returning,Card
+ORD-00723,2025-09-08,East,Technology,Printer,2,10656.02,0.1,19180.84,17213.85,1966.99,Returning,UPI
+ORD-01144,2025-09-08,Central,Technology,Laptop,4,64855.41,0.05,246450.56,181306.88,65143.68,Returning,UPI
+ORD-00775,2025-09-09,East,Office Supplies,Stapler,8,202.16,0.1,1455.55,1020.25,435.3,Returning,Card
+ORD-00865,2025-09-09,West,Office Supplies,Pen Set,7,166.85,0.0,1167.95,854.73,313.22,Returning,UPI
+ORD-00361,2025-09-09,South,Office Supplies,Paper,3,327.06,0.2,784.94,738.32,46.62,New,UPI
+ORD-00477,2025-09-10,North,Office Supplies,Pen Set,6,176.79,0.0,1060.74,816.1,244.64,Returning,Cash
+ORD-01163,2025-09-11,North,Office Supplies,Paper,8,336.41,0.1,2422.15,1622.63,799.52,New,UPI
+ORD-00650,2025-09-11,North,Furniture,Filing Cabinet,6,6564.24,0.0,39385.44,31771.27,7614.17,New,Card
+ORD-00780,2025-09-12,South,Office Supplies,Paper,7,315.19,0.1,1985.7,1527.83,457.87,Returning,Net Banking
+ORD-00856,2025-09-12,South,Office Supplies,Notebook,6,93.54,0.0,561.24,329.19,232.05,New,Card
+ORD-00297,2025-09-12,Central,Technology,Mouse,6,607.49,0.2,2915.95,2972.02,-56.07,Returning,UPI
+ORD-01007,2025-09-12,East,Furniture,Filing Cabinet,3,5692.34,0.15,14515.47,10284.7,4230.77,Returning,Card
+ORD-01158,2025-09-12,Central,Technology,Laptop,8,63987.87,0.2,409522.37,355432.93,54089.44,New,Card
+ORD-00560,2025-09-13,South,Office Supplies,Paper,5,318.46,0.0,1592.3,1106.67,485.63,Returning,Net Banking
+ORD-00882,2025-09-13,West,Technology,Keyboard,3,1529.56,0.1,4129.81,3386.9,742.91,Returning,Net Banking
+ORD-01150,2025-09-13,North,Office Supplies,Stapler,6,257.98,0.0,1547.88,1021.71,526.17,Returning,UPI
+ORD-00146,2025-09-14,South,Furniture,Office Chair,7,9432.23,0.15,56121.77,42204.5,13917.27,Returning,Card
+ORD-00835,2025-09-15,South,Technology,Mouse,2,670.79,0.0,1341.58,814.29,527.29,Returning,UPI
+ORD-01127,2025-09-15,East,Technology,Keyboard,3,1477.3,0.2,3545.52,2988.5,557.02,Returning,Cash
+ORD-00643,2025-09-15,Central,Furniture,Desk,1,16334.93,0.0,16334.93,10859.75,5475.18,Returning,Net Banking
+ORD-00151,2025-09-16,East,Technology,Keyboard,3,1703.22,0.0,5109.66,3449.76,1659.9,New,Net Banking
+ORD-00125,2025-09-16,East,Technology,Monitor,2,12378.95,0.1,22282.11,14775.11,7507.0,Returning,Net Banking
+ORD-00232,2025-09-17,East,Technology,Keyboard,6,1616.43,0.15,8243.79,6485.41,1758.38,Returning,UPI
+ORD-01042,2025-09-17,West,Office Supplies,Desk Organizer,6,484.33,0.05,2760.68,2129.72,630.96,New,UPI
+ORD-00610,2025-09-18,South,Technology,Mouse,8,760.5,0.1,5475.6,4751.18,724.42,New,UPI
+ORD-00006,2025-09-18,Central,Office Supplies,Notebook,1,87.52,0.1,78.77,51.79,26.98,New,Card
+ORD-00037,2025-09-18,Central,Office Supplies,Paper,1,410.6,0.0,410.6,309.03,101.57,Returning,UPI
+ORD-00668,2025-09-20,East,Office Supplies,Paper,5,361.78,0.0,1808.9,1308.75,500.15,Returning,Net Banking
+ORD-00427,2025-09-22,North,Office Supplies,Paper,6,387.4,0.0,2324.4,1500.72,823.68,New,UPI
+ORD-00829,2025-09-22,South,Technology,Mouse,3,673.1,0.0,2019.3,1414.38,604.92,Returning,UPI
+ORD-00492,2025-09-25,Central,Technology,Laptop,1,49586.37,0.15,42148.41,31335.29,10813.12,Returning,Card
+ORD-00504,2025-09-25,East,Technology,Monitor,8,10872.0,0.1,78278.4,54521.6,23756.8,Returning,UPI
+ORD-01023,2025-09-26,Central,Office Supplies,Stapler,8,201.13,0.1,1448.14,1068.13,380.01,New,Cash
+ORD-00921,2025-09-29,West,Furniture,Bookshelf,6,6384.8,0.05,36393.36,27115.25,9278.11,Returning,Net Banking
+ORD-00396,2025-09-30,Central,Technology,Mouse,3,782.62,0.15,1995.68,1633.87,361.81,Returning,UPI
+ORD-00558,2025-09-30,West,Technology,Laptop,7,52351.37,0.2,293167.67,293135.6,32.07,Returning,Cash
+ORD-00781,2025-10-02,Central,Technology,Laptop,3,55658.59,0.0,166975.77,123587.26,43388.51,Returning,Net Banking
+ORD-00812,2025-10-03,South,Office Supplies,Stapler,5,212.61,0.2,850.44,842.61,7.83,Returning,Card
+ORD-00517,2025-10-05,North,Office Supplies,Desk Organizer,3,478.71,0.0,1436.13,1003.79,432.34,Returning,UPI
+ORD-01141,2025-10-05,North,Furniture,Desk,3,14312.13,0.2,34349.11,29746.51,4602.6,Returning,UPI
+ORD-00904,2025-10-07,East,Office Supplies,Pen Set,3,134.72,0.0,404.16,327.26,76.9,Returning,UPI
+ORD-00375,2025-10-08,West,Office Supplies,Paper,5,326.57,0.05,1551.21,986.56,564.65,New,Card
+ORD-01004,2025-10-09,Central,Technology,Monitor,8,11610.44,0.0,92883.52,69443.76,23439.76,Returning,Card
+ORD-00035,2025-10-10,North,Furniture,Filing Cabinet,6,7067.14,0.0,42402.84,29855.19,12547.65,Returning,Net Banking
+ORD-00565,2025-10-11,West,Furniture,Office Chair,3,9138.82,0.1,24674.81,18087.49,6587.32,New,UPI
+ORD-00358,2025-10-12,North,Technology,Printer,8,10158.65,0.0,81269.2,52512.29,28756.91,New,UPI
+ORD-00362,2025-10-12,North,Furniture,Office Chair,3,9843.15,0.15,25100.03,20997.0,4103.03,Returning,UPI
+ORD-00048,2025-10-13,Central,Technology,Keyboard,1,1714.55,0.1,1543.1,1207.45,335.65,Returning,Card
+ORD-00389,2025-10-13,Central,Office Supplies,Stapler,6,258.72,0.2,1241.86,1242.69,-0.83,Returning,UPI
+ORD-00364,2025-10-14,West,Office Supplies,Notebook,5,90.36,0.0,451.8,354.08,97.72,Returning,UPI
+ORD-00579,2025-10-14,South,Technology,Mouse,3,762.33,0.1,2058.29,1429.57,628.72,New,Card
+ORD-00304,2025-10-16,North,Technology,Mouse,8,645.08,0.0,5160.64,3490.21,1670.43,Returning,UPI
+ORD-00828,2025-10-16,Central,Furniture,Desk,1,15470.45,0.05,14696.93,12500.32,2196.61,Returning,Net Banking
+ORD-00095,2025-10-17,Central,Office Supplies,Notebook,5,85.66,0.0,428.3,345.61,82.69,Returning,Card
+ORD-00740,2025-10-17,West,Office Supplies,Notebook,3,85.16,0.1,229.93,168.19,61.74,Returning,Net Banking
+ORD-00179,2025-10-19,Central,Technology,Printer,4,9966.68,0.0,39866.72,23529.83,16336.89,Returning,UPI
+ORD-00592,2025-10-20,West,Furniture,Office Chair,3,7780.87,0.15,19841.22,14603.67,5237.55,Returning,Net Banking
+ORD-00220,2025-10-20,South,Technology,Monitor,6,10979.96,0.0,65879.76,48123.09,17756.67,Returning,UPI
+ORD-01037,2025-10-21,East,Furniture,Desk,5,12851.54,0.0,64257.7,47072.77,17184.93,Returning,Net Banking
+ORD-00067,2025-10-23,South,Furniture,Desk,2,15670.18,0.15,26639.31,19438.79,7200.52,New,Net Banking
+ORD-00345,2025-10-23,Central,Office Supplies,Stapler,3,222.68,0.0,668.04,396.71,271.33,Returning,Net Banking
+ORD-01108,2025-10-24,Central,Furniture,Office Chair,3,7895.18,0.0,23685.54,18362.12,5323.42,Returning,UPI
+ORD-01154,2025-10-25,Central,Furniture,Bookshelf,2,6508.28,0.0,13016.56,9751.77,3264.79,Returning,Net Banking
+ORD-00843,2025-10-25,West,Office Supplies,Desk Organizer,3,479.54,0.0,1438.62,1039.69,398.93,Returning,Card
+ORD-00202,2025-10-25,North,Furniture,Bookshelf,5,7149.28,0.05,33959.08,22259.25,11699.83,Returning,UPI
+ORD-00840,2025-10-26,North,Technology,Mouse,2,623.62,0.15,1060.15,727.54,332.61,Returning,Cash
+ORD-00943,2025-10-29,East,Furniture,Filing Cabinet,7,6022.64,0.1,37942.63,29629.34,8313.29,New,Cash
+ORD-00642,2025-10-30,Central,Technology,Mouse,5,656.83,0.1,2955.74,2165.86,789.88,New,Net Banking
+ORD-00529,2025-10-30,East,Office Supplies,Desk Organizer,2,423.22,0.1,761.8,523.52,238.28,Returning,UPI
+ORD-00324,2025-10-30,South,Furniture,Desk,2,12552.76,0.0,25105.52,19741.05,5364.47,Returning,UPI
+ORD-01170,2025-10-31,West,Office Supplies,Pen Set,1,171.48,0.0,171.48,128.15,43.33,Returning,Card
+ORD-00153,2025-10-31,North,Technology,Mouse,2,601.28,0.2,962.05,902.41,59.64,Returning,Card
+ORD-01103,2025-11-01,West,Furniture,Desk,1,13776.71,0.0,13776.71,10134.21,3642.5,Returning,UPI
+ORD-00804,2025-11-01,North,Furniture,Filing Cabinet,5,7131.44,0.1,32091.48,25670.45,6421.03,New,Card
+ORD-00669,2025-11-01,Central,Technology,Keyboard,6,1417.01,0.1,7651.85,6210.84,1441.01,Returning,Net Banking
+ORD-01081,2025-11-02,North,Technology,Monitor,5,11031.63,0.0,55158.15,38318.56,16839.59,New,UPI
+ORD-00715,2025-11-02,Central,Office Supplies,Desk Organizer,5,393.68,0.1,1771.56,1287.58,483.98,New,Card
+ORD-00969,2025-11-02,West,Furniture,Filing Cabinet,1,5530.37,0.05,5253.85,4198.22,1055.63,New,UPI
+ORD-00530,2025-11-03,East,Furniture,Bookshelf,8,6650.95,0.15,45226.46,32938.69,12287.77,New,Net Banking
+ORD-01006,2025-11-03,South,Office Supplies,Paper,3,330.14,0.0,990.42,641.8,348.62,New,Card
+ORD-00733,2025-11-03,West,Technology,Laptop,1,57935.16,0.1,52141.64,47123.93,5017.71,New,Card
+ORD-00061,2025-11-04,South,Office Supplies,Notebook,2,75.26,0.0,150.52,97.54,52.98,Returning,UPI
+ORD-00527,2025-11-05,South,Technology,Mouse,8,653.27,0.1,4703.54,3387.08,1316.46,Returning,UPI
+ORD-01067,2025-11-06,Central,Office Supplies,Desk Organizer,6,478.94,0.05,2729.96,1949.82,780.14,New,UPI
+ORD-00577,2025-11-06,North,Furniture,Bookshelf,2,6587.01,0.15,11197.92,9140.82,2057.1,New,Card
+ORD-00452,2025-11-06,South,Technology,Laptop,1,48053.8,0.0,48053.8,33254.22,14799.58,Returning,Cash
+ORD-00264,2025-11-06,East,Office Supplies,Notebook,3,84.37,0.1,227.8,198.98,28.82,New,Cash
+ORD-00586,2025-11-06,North,Office Supplies,Pen Set,3,127.84,0.15,325.99,287.22,38.77,New,Card
+ORD-00024,2025-11-07,North,Office Supplies,Pen Set,4,169.74,0.1,611.06,420.32,190.74,Returning,Net Banking
+ORD-00499,2025-11-07,Central,Technology,Monitor,1,10298.79,0.05,9783.85,7979.33,1804.52,New,Card
+ORD-00862,2025-11-08,East,Furniture,Desk,3,12687.88,0.0,38063.64,24573.98,13489.66,New,UPI
+ORD-00421,2025-11-08,South,Technology,Mouse,5,699.12,0.1,3146.04,2417.22,728.82,New,UPI
+ORD-01182,2025-11-08,Central,Furniture,Office Chair,4,9685.66,0.0,38742.64,25015.91,13726.73,New,Cash
+ORD-00438,2025-11-08,East,Technology,Keyboard,7,1630.15,0.15,9699.39,8570.76,1128.63,Returning,Cash
+ORD-00722,2025-11-10,Central,Office Supplies,Paper,1,385.29,0.1,346.76,224.41,122.35,Returning,UPI
+ORD-00693,2025-11-10,North,Office Supplies,Notebook,6,71.5,0.0,429.0,328.3,100.7,Returning,Cash
+ORD-01143,2025-11-10,South,Furniture,Filing Cabinet,5,5524.95,0.0,27624.75,18032.0,9592.75,Returning,UPI
+ORD-00491,2025-11-12,Central,Technology,Keyboard,4,1699.08,0.0,6796.32,5083.66,1712.66,New,Card
+ORD-00470,2025-11-12,East,Technology,Monitor,5,13966.14,0.1,62847.63,55368.02,7479.61,Returning,Cash
+ORD-00409,2025-11-13,South,Technology,Printer,8,10865.2,0.1,78229.44,55431.09,22798.35,New,UPI
+ORD-00754,2025-11-14,South,Furniture,Office Chair,2,9562.24,0.0,19124.48,13063.06,6061.42,New,Cash
+ORD-00764,2025-11-14,East,Technology,Monitor,5,10929.78,0.15,46451.57,39290.95,7160.62,Returning,UPI
+ORD-00382,2025-11-14,West,Technology,Mouse,1,699.21,0.1,629.29,406.67,222.62,New,Net Banking
+ORD-00680,2025-11-14,West,Office Supplies,Paper,2,331.12,0.0,662.24,527.25,134.99,Returning,UPI
+ORD-00348,2025-11-14,Central,Office Supplies,Stapler,5,217.25,0.0,1086.25,646.34,439.91,New,UPI
+ORD-00181,2025-11-15,South,Office Supplies,Paper,1,385.63,0.2,308.5,307.51,0.99,Returning,UPI
+ORD-00286,2025-11-15,East,Office Supplies,Paper,1,308.25,0.15,262.01,191.73,70.28,Returning,UPI
+ORD-00319,2025-11-16,West,Technology,Keyboard,1,1546.7,0.0,1546.7,1123.67,423.03,Returning,UPI
+ORD-00081,2025-11-17,East,Furniture,Bookshelf,5,7863.94,0.1,35387.73,23056.23,12331.5,Returning,Card
+ORD-00936,2025-11-17,East,Furniture,Filing Cabinet,3,6925.08,0.0,20775.24,15464.25,5310.99,Returning,Net Banking
+ORD-01109,2025-11-17,Central,Furniture,Desk,5,14767.38,0.0,73836.9,50468.48,23368.42,Returning,UPI
+ORD-00926,2025-11-21,South,Technology,Printer,2,11042.42,0.0,22084.84,16245.99,5838.85,Returning,Card
+ORD-00694,2025-11-21,South,Office Supplies,Stapler,5,217.05,0.1,976.73,827.47,149.26,Returning,Card
+ORD-00383,2025-11-22,Central,Office Supplies,Notebook,5,75.95,0.0,379.75,308.37,71.38,Returning,Card
+ORD-00949,2025-11-22,West,Furniture,Desk,7,13868.08,0.0,97076.56,62680.91,34395.65,Returning,Net Banking
+ORD-00763,2025-11-23,Central,Furniture,Office Chair,5,9206.7,0.05,43731.82,33331.86,10399.96,New,Net Banking
+ORD-00965,2025-11-23,East,Office Supplies,Paper,6,307.91,0.1,1662.71,1339.17,323.54,New,Net Banking
+ORD-00571,2025-11-23,East,Furniture,Filing Cabinet,2,6662.16,0.0,13324.32,8890.42,4433.9,Returning,Card
+ORD-00640,2025-11-23,East,Furniture,Bookshelf,1,6900.9,0.0,6900.9,4541.94,2358.96,Returning,UPI
+ORD-00776,2025-11-25,East,Office Supplies,Notebook,5,72.16,0.05,342.76,226.83,115.93,Returning,Card
+ORD-00340,2025-11-26,Central,Technology,Monitor,3,12732.4,0.1,34377.48,28678.92,5698.56,Returning,UPI
+ORD-00671,2025-11-26,South,Furniture,Desk,6,15451.53,0.0,92709.18,60527.79,32181.39,New,Card
+ORD-00293,2025-11-27,North,Office Supplies,Stapler,1,240.71,0.2,192.57,188.52,4.05,Returning,UPI
+ORD-00448,2025-11-28,North,Office Supplies,Paper,1,366.03,0.2,292.82,295.48,-2.66,New,UPI
+ORD-00684,2025-11-30,Central,Office Supplies,Stapler,8,251.0,0.1,1807.2,1320.08,487.12,Returning,UPI
+ORD-01054,2025-11-30,North,Furniture,Bookshelf,3,5992.24,0.1,16179.05,11125.16,5053.89,Returning,Card
+ORD-00274,2025-11-30,Central,Office Supplies,Desk Organizer,2,529.98,0.05,1006.96,821.83,185.13,Returning,Card
+ORD-01083,2025-11-30,East,Technology,Monitor,2,10422.24,0.05,19802.26,12288.04,7514.22,Returning,Net Banking
+ORD-00195,2025-12-01,West,Furniture,Office Chair,8,8557.03,0.0,68456.24,40554.38,27901.86,New,Card
+ORD-00683,2025-12-01,West,Technology,Keyboard,7,1768.39,0.0,12378.73,7477.73,4901.0,New,UPI
+ORD-00515,2025-12-01,West,Technology,Mouse,2,729.92,0.0,1459.84,1135.58,324.26,Returning,UPI
+ORD-00751,2025-12-02,East,Technology,Printer,4,9051.86,0.05,34397.07,24769.5,9627.57,Returning,Net Banking
+ORD-00649,2025-12-02,South,Office Supplies,Stapler,1,194.71,0.1,175.24,115.51,59.73,Returning,UPI
+ORD-00451,2025-12-02,South,Technology,Printer,1,8512.01,0.05,8086.41,6268.55,1817.86,Returning,Card
+ORD-00503,2025-12-03,North,Technology,Monitor,4,12531.53,0.0,50126.12,34269.82,15856.3,New,Card
+ORD-00200,2025-12-03,Central,Technology,Monitor,1,11556.9,0.0,11556.9,8074.85,3482.05,New,UPI
+ORD-00999,2025-12-03,North,Office Supplies,Desk Organizer,8,408.19,0.05,3102.24,1973.98,1128.26,New,UPI
+ORD-00853,2025-12-04,North,Technology,Laptop,3,63211.24,0.05,180152.03,146255.77,33896.26,Returning,UPI
+ORD-00337,2025-12-04,West,Technology,Printer,3,9113.47,0.05,25973.39,17106.91,8866.48,Returning,UPI
+ORD-00466,2025-12-06,North,Technology,Printer,6,8391.48,0.1,45313.99,39303.4,6010.59,New,UPI
+ORD-00609,2025-12-06,South,Office Supplies,Paper,8,312.01,0.0,2496.08,1836.42,659.66,New,Net Banking
+ORD-00797,2025-12-07,South,Office Supplies,Notebook,5,85.03,0.1,382.63,290.78,91.85,Returning,Net Banking
+ORD-00861,2025-12-07,North,Office Supplies,Pen Set,2,145.77,0.05,276.96,177.84,99.12,Returning,UPI
+ORD-00064,2025-12-07,Central,Office Supplies,Desk Organizer,7,430.35,0.05,2861.83,2101.36,760.47,Returning,UPI
+ORD-00355,2025-12-08,North,Office Supplies,Notebook,1,76.15,0.05,72.34,44.95,27.39,Returning,UPI
+ORD-00208,2025-12-08,West,Office Supplies,Stapler,7,249.21,0.0,1744.47,1127.31,617.16,Returning,UPI
+ORD-00417,2025-12-08,West,Office Supplies,Paper,5,395.79,0.05,1880.0,1537.12,342.88,Returning,UPI
+ORD-00046,2025-12-09,North,Office Supplies,Pen Set,6,140.59,0.15,717.01,525.59,191.42,Returning,Card
+ORD-00404,2025-12-10,West,Office Supplies,Stapler,4,227.7,0.15,774.18,675.25,98.93,Returning,UPI
+ORD-00959,2025-12-10,South,Office Supplies,Paper,6,395.28,0.05,2253.1,1511.64,741.46,Returning,UPI
+ORD-00947,2025-12-11,Central,Furniture,Desk,3,15735.76,0.0,47207.28,33924.79,13282.49,Returning,Card
+ORD-00441,2025-12-11,East,Technology,Mouse,7,757.83,0.05,5039.57,3553.42,1486.15,Returning,Cash
+ORD-00325,2025-12-12,North,Office Supplies,Pen Set,1,140.07,0.0,140.07,114.37,25.7,Returning,UPI
+ORD-00012,2025-12-13,West,Furniture,Office Chair,8,8187.94,0.05,62228.34,53071.62,9156.72,Returning,Card
+ORD-00914,2025-12-16,East,Furniture,Bookshelf,3,6504.23,0.0,19512.69,13276.7,6235.99,Returning,Cash
+ORD-00594,2025-12-16,Central,Technology,Printer,6,8782.02,0.05,50057.51,37625.09,12432.42,New,Net Banking
+ORD-00894,2025-12-16,West,Office Supplies,Desk Organizer,4,450.26,0.1,1620.94,1424.57,196.37,Returning,Card
+ORD-00851,2025-12-16,West,Technology,Mouse,7,640.45,0.1,4034.84,3358.95,675.89,Returning,UPI
+ORD-01198,2025-12-17,North,Technology,Keyboard,5,1628.0,0.0,8140.0,5159.84,2980.16,Returning,Net Banking
+ORD-00141,2025-12-18,East,Technology,Mouse,3,653.84,0.0,1961.52,1581.99,379.53,New,Net Banking
+ORD-00555,2025-12-19,South,Furniture,Desk,4,16471.21,0.0,65884.84,52952.12,12932.72,Returning,Cash
+ORD-00772,2025-12-21,North,Office Supplies,Stapler,5,250.7,0.0,1253.5,765.65,487.85,Returning,UPI
+ORD-01082,2025-12-23,South,Technology,Keyboard,2,1630.81,0.0,3261.62,2507.78,753.84,Returning,UPI
+ORD-00265,2025-12-23,West,Technology,Monitor,7,10503.89,0.0,73527.23,42714.51,30812.72,New,UPI
+ORD-01088,2025-12-23,North,Office Supplies,Stapler,3,204.28,0.0,612.84,379.87,232.97,Returning,UPI
+ORD-00347,2025-12-24,East,Furniture,Desk,5,12334.74,0.0,61673.7,49562.88,12110.82,Returning,Cash
+ORD-00145,2025-12-25,Central,Office Supplies,Notebook,7,87.78,0.0,614.46,373.77,240.69,Returning,Card
+ORD-00356,2025-12-25,South,Furniture,Office Chair,7,7864.76,0.0,55053.32,42017.72,13035.6,Returning,UPI
+ORD-01056,2025-12-27,South,Office Supplies,Pen Set,5,155.33,0.15,660.15,480.8,179.35,Returning,UPI
+ORD-00511,2025-12-27,Central,Furniture,Bookshelf,2,6269.02,0.0,12538.04,7361.83,5176.21,Returning,Net Banking
+ORD-01117,2025-12-27,West,Office Supplies,Desk Organizer,4,505.37,0.0,2021.48,1317.09,704.39,New,Cash
+ORD-00161,2025-12-28,East,Furniture,Office Chair,5,7603.9,0.1,34217.55,28208.19,6009.36,New,Card
+ORD-00810,2025-12-28,Central,Technology,Mouse,8,679.89,0.0,5439.12,3820.46,1618.66,Returning,Card
+ORD-00691,2025-12-28,South,Technology,Mouse,6,721.81,0.1,3897.77,2602.97,1294.8,Returning,Card
+ORD-00401,2025-12-29,West,Technology,Monitor,2,12184.79,0.0,24369.58,19606.11,4763.47,New,UPI
+ORD-01169,2025-12-29,North,Technology,Laptop,4,58195.86,0.05,221144.27,177643.54,43500.73,Returning,Net Banking
+ORD-00820,2025-12-30,North,Technology,Keyboard,8,1323.71,0.1,9530.71,7478.51,2052.2,Returning,Card
